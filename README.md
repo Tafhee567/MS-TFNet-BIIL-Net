@@ -7,6 +7,7 @@ Research implementation of a two-stage deep learning framework for wireless atta
 - [Repository](https://github.com/Tafhee567/MS-TFNet-BIIL-Net)
 - [Complete notebook with saved outputs](./fanet-image-with-jamming.ipynb)
 - [Open in Google Colab](https://colab.research.google.com/github/Tafhee567/MS-TFNet-BIIL-Net/blob/main/fanet-image-with-jamming.ipynb)
+- [Open in Kaggle](https://www.kaggle.com/code/tafhee01/fanet-image-with-jamming)
 - [Dependencies](./requirements.txt)
 - [MS-TFNet configuration](./configs/mstfnet.yaml)
 - [BIIL-Net configuration](./configs/biilnet.yaml)
@@ -15,7 +16,7 @@ The original experiments were conducted on Kaggle. The public Kaggle notebook UR
 
 ## Datasets
 
-- **DroneAttackRF:** Kaggle release, six RF intrusion classes. DS64frame is used for training, validation and held-out testing; DS125frame and DS500frame are used for cross-frame evaluation after similarity-based exclusion. See notebook positions 1–4 for discovery, auditing, grouping and preprocessing.
+- **[DroneAttackRF](https://www.kaggle.com/datasets/cengizhanyapcolu/dronerfattack-dataset):** Kaggle release, six RF intrusion classes. DS64frame is used for training, validation and held-out testing; DS125frame and DS500frame are used for cross-frame evaluation after similarity-based exclusion. See notebook positions 1–4 for discovery, auditing, grouping and preprocessing.
 - **[FedJam](https://huggingface.co/datasets/panitsasi/FedJam):** paired RF spectrograms and temporal KPIs, four jamming classes. The official test partition is preserved. See positions 16–19 for local dataset acquisition, overlap filtering, grouping, partitioning and training-only normalization. The exact DroneAttackRF public dataset URL is not recorded here; use the original Kaggle dataset attachment.
 
 ## Environment and hardware
