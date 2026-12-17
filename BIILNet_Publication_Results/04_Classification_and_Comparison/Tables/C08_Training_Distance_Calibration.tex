@@ -1,0 +1,22 @@
+\begin{tabular}{lllrrrrrrrr}
+\toprule
+representation & reference & metric & calibration\_queries & reference\_observations & q01 & q05 & q25 & median & q75 & q95 \\
+\midrule
+RF\_Perceptual\_Hash & labelled\_10pct & hamming & 2048 & 2373 & 2.0000 & 4.0000 & 6.0000 & 10.0000 & 12.0000 & 14.0000 \\
+RF\_Perceptual\_Hash & full\_training & hamming & 2048 & 23754 & 0.0000 & 0.0000 & 2.0000 & 4.0000 & 6.0000 & 8.0000 \\
+RF\_Raw\_Pixels & labelled\_10pct & rms & 2048 & 2373 & 0.0168 & 0.0219 & 0.0471 & 0.0578 & 0.0627 & 0.0700 \\
+RF\_Raw\_Pixels & full\_training & rms & 2048 & 23754 & 0.0000 & 0.0150 & 0.0189 & 0.0216 & 0.0263 & 0.0410 \\
+RF\_Pretrained\_Embedding & labelled\_10pct & cosine & 2048 & 2373 & 0.0005 & 0.0006 & 0.0008 & 0.0009 & 0.0011 & 0.0015 \\
+RF\_Pretrained\_Embedding & full\_training & cosine & 2048 & 23754 & 0.0000 & 0.0005 & 0.0006 & 0.0007 & 0.0009 & 0.0012 \\
+KPI\_Raw & labelled\_10pct & rms & 2048 & 2373 & 0.0144 & 0.0160 & 0.0178 & 0.0196 & 0.0423 & 0.1558 \\
+KPI\_Raw & full\_training & rms & 2048 & 23754 & 0.0009 & 0.0149 & 0.0170 & 0.0187 & 0.0305 & 0.0901 \\
+KPI\_Standardized & labelled\_10pct & rms & 2048 & 2373 & 0.0748 & 0.0839 & 0.0935 & 0.1077 & 0.2507 & 1.2528 \\
+KPI\_Standardized & full\_training & rms & 2048 & 23754 & 0.0069 & 0.0784 & 0.0894 & 0.1013 & 0.1819 & 1.1017 \\
+KPI\_Valid\_Prefix & labelled\_10pct & rms & 2048 & 2373 & 0.0121 & 0.0136 & 0.0152 & 0.0168 & 0.0366 & 0.1533 \\
+KPI\_Valid\_Prefix & full\_training & rms & 2048 & 23754 & 0.0009 & 0.0123 & 0.0143 & 0.0158 & 0.0275 & 0.0789 \\
+KPI\_Statistical & labelled\_10pct & rms & 2048 & 2373 & 0.0189 & 0.0264 & 0.0412 & 0.0621 & 0.1187 & 0.4062 \\
+KPI\_Statistical & full\_training & rms & 2048 & 23754 & 0.0054 & 0.0167 & 0.0266 & 0.0373 & 0.0597 & 0.1765 \\
+Multimodal\_Balanced & labelled\_10pct & euclidean & 2048 & 2373 & 0.0461 & 0.0573 & 0.0778 & 0.0994 & 0.1376 & 0.2420 \\
+Multimodal\_Balanced & full\_training & euclidean & 2048 & 23754 & 0.0336 & 0.0421 & 0.0574 & 0.0692 & 0.0860 & 0.1316 \\
+\bottomrule
+\end{tabular}

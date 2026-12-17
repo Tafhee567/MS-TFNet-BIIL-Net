@@ -1,0 +1,7 @@
+Regime,ID,Configuration,RF Pretraining,Shared-Private,Bidirectional Prediction,Adaptive Fusion,Feature Imputation,Parameters,Accuracy,Precision,Recall,Macro-F1,RF Missing F1,KPI Missing F1,Source
+data_limited,A01,Without RF Pretraining,0,1,1,1,1,572975,98.0139,98.0713,98.0139,98.0225,72.5272,58.5856,Original completed Cell 24 execution output; four-decimal displayed results
+data_limited,A02,Without Shared-Private,1,0,1,1,1,613295,97.5278,97.5426,97.5278,97.519,39.3445,73.4947,Original completed Cell 24 execution output; four-decimal displayed results
+data_limited,A03,Without Bidirectional Prediction,1,1,0,1,0,539311,96.2639,96.2751,96.2639,96.2475,46.2252,72.9139,Original completed Cell 24 execution output; four-decimal displayed results
+data_limited,A04,Without Adaptive Fusion,1,1,1,0,1,547949,99.1944,99.1954,99.1944,99.1942,52.5693,80.095,Original completed Cell 24 execution output; four-decimal displayed results
+data_limited,A05,Without Feature Imputation,1,1,1,1,0,572975,98.9028,98.9045,98.9028,98.9034,54.4044,82.2206,Original completed Cell 24 execution output; four-decimal displayed results
+data_limited,A06,Complete BIIL-Net,1,1,1,1,1,572975,98.9028,98.9045,98.9028,98.9034,56.1006,82.673,Original completed Cell 24 execution output; four-decimal displayed results

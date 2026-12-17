@@ -1,0 +1,26 @@
+\begin{tabular}{lllrrrrrrrr}
+\toprule
+Representation & Scaling & Partition & Dimensions & global\_fisher\_ratio & class\_explained\_variance & within\_class\_scatter & between\_class\_scatter & mean\_normalized\_class\_separation & minimum\_normalized\_class\_separation & pulse\_single\_tone\_separation \\
+\midrule
+Pretrained RF & Raw & Training & 128 & 0.0158 & 0.0156 & 0.3165 & 0.0050 & 0.1895 & 0.0698 & 0.0698 \\
+Pretrained RF & Raw & Validation & 128 & 0.0155 & 0.0153 & 0.3140 & 0.0049 & 0.1868 & 0.0635 & 0.0635 \\
+Pretrained RF & Training-standardized & Training & 128 & 0.0132 & 0.0130 & 126.3372 & 1.6628 & 0.1738 & 0.0700 & 0.0700 \\
+Pretrained RF & Training-standardized & Validation & 128 & 0.0137 & 0.0135 & 125.3309 & 1.7188 & 0.1781 & 0.0788 & 0.0788 \\
+Statistical KPI & Raw & Training & 80 & 0.0681 & 0.0638 & 7444.5960 & 507.2523 & 0.3983 & 0.0769 & 0.1433 \\
+Statistical KPI & Raw & Validation & 80 & 0.0716 & 0.0668 & 7278.4645 & 520.7907 & 0.4112 & 0.0963 & 0.1721 \\
+Statistical KPI & Training-standardized & Training & 80 & 0.0785 & 0.0728 & 67.6872 & 5.3128 & 0.4594 & 0.1628 & 0.2477 \\
+Statistical KPI & Training-standardized & Validation & 80 & 0.0805 & 0.0745 & 64.6547 & 5.2040 & 0.4679 & 0.1818 & 0.2643 \\
+Temporal KPI & Raw & Training & 120 & 0.1119 & 0.1006 & 19.2226 & 2.1501 & 0.5336 & 0.0949 & 0.2235 \\
+Temporal KPI & Raw & Validation & 120 & 0.1091 & 0.0984 & 19.0380 & 2.0768 & 0.5235 & 0.0814 & 0.2182 \\
+Temporal KPI & Training-standardized & Training & 120 & 0.0579 & 0.0548 & 102.0849 & 5.9151 & 0.3947 & 0.1486 & 0.2109 \\
+Temporal KPI & Training-standardized & Validation & 120 & 0.0576 & 0.0545 & 100.1205 & 5.7708 & 0.3966 & 0.1646 & 0.2246 \\
+Spectral KPI & Raw & Training & 60 & 0.0950 & 0.0868 & 0.6229 & 0.0592 & 0.4805 & 0.1412 & 0.1412 \\
+Spectral KPI & Raw & Validation & 60 & 0.0957 & 0.0873 & 0.6172 & 0.0591 & 0.4810 & 0.1443 & 0.1546 \\
+Spectral KPI & Training-standardized & Training & 60 & 0.0447 & 0.0428 & 57.4336 & 2.5664 & 0.3457 & 0.1478 & 0.1478 \\
+Spectral KPI & Training-standardized & Validation & 60 & 0.0381 & 0.0367 & 67.8593 & 2.5828 & 0.3287 & 0.1468 & 0.1468 \\
+Combined KPI & Raw & Training & 260 & 0.0683 & 0.0639 & 7464.4415 & 509.4617 & 0.3987 & 0.0770 & 0.1436 \\
+Combined KPI & Raw & Validation & 260 & 0.0717 & 0.0669 & 7298.1197 & 522.9266 & 0.4116 & 0.0963 & 0.1723 \\
+Combined KPI & Training-standardized & Training & 260 & 0.0607 & 0.0572 & 227.2057 & 13.7943 & 0.4037 & 0.1762 & 0.2098 \\
+Combined KPI & Training-standardized & Validation & 260 & 0.0583 & 0.0551 & 232.6345 & 13.5576 & 0.3994 & 0.1657 & 0.2169 \\
+\bottomrule
+\end{tabular}

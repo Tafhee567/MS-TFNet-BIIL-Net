@@ -1,0 +1,11 @@
+Component,parameters,trainable_parameters,frozen_parameters
+rf_encoder,209896,209896,0
+kpi_encoder,45633,45633,0
+rf_projection,50048,50048,0
+kpi_projection,50048,50048,0
+rf_to_kpi,16832,16832,0
+kpi_to_rf,16832,16832,0
+rf_reconstruction,33280,33280,0
+kpi_reconstruction,33280,33280,0
+adaptive_fusion,108482,108482,0
+classifier,8644,8644,0

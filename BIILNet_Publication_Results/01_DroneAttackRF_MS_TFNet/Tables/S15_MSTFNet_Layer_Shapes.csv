@@ -1,0 +1,9 @@
+layer,expected_shape,actual_shape,shape_status,finite_values
+input,"(2, 3, 208, 288)","(2, 3, 208, 288)",PASS,PASS
+stem_features,"(2, 24, 104, 144)","(2, 24, 104, 144)",PASS,PASS
+stage1_features,"(2, 32, 52, 72)","(2, 32, 52, 72)",PASS,PASS
+stage2_features,"(2, 64, 26, 36)","(2, 64, 26, 36)",PASS,PASS
+stage3_features,"(2, 96, 13, 18)","(2, 96, 13, 18)",PASS,PASS
+aggregated_features,"(2, 384)","(2, 384)",PASS,PASS
+embedding,"(2, 128)","(2, 128)",PASS,PASS
+logits,"(2, 6)","(2, 6)",PASS,PASS

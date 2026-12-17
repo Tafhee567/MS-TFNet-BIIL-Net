@@ -1,0 +1,8 @@
+module,parameters,percentage
+Convolutional Stem,696,0.330374519390516
+Stage I,13256,6.292305501495229
+Stage II,41360,19.63260074998813
+Stage III,105048,49.86376797835477
+Statistical Aggregation,0,0.0
+Embedding Projection,49536,23.51355200075948
+Classification Head,774,0.3673992500118669

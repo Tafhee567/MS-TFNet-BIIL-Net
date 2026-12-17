@@ -1,0 +1,4 @@
+Partition,Observations,Percentage of original dataset,benign,pulse,single_tone,wideband
+train,23754,65.98333333333333,6089,5934,5902,5829
+validation,4188,11.633333333333333,1074,1045,1043,1026
+test,7200,20.0,1800,1800,1800,1800

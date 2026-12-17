@@ -1,0 +1,4 @@
+partition,samples,batch_size,batches,last_batch_size,shuffle,drop_last
+train,4523,64,71,43,True,False
+validation,970,64,16,10,False,False
+test,969,64,16,9,False,False

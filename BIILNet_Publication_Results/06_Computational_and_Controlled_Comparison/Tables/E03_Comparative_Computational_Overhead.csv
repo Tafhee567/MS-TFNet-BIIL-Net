@@ -1,0 +1,3 @@
+Compared With,Parameter Difference,Parameter Overhead (%),FLOPs Overhead (%),Latency Overhead (%),Throughput Difference (%)
+Conventional_Concat,225090,64.70241602828521,0.1909997692361553,20.598657533412656,-4.914379533795666
+Capacity_Matched_Concat,-141,-0.0246023492626257,-0.0013244137815671,24.05997980124661,-5.337405679236396

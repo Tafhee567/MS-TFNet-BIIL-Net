@@ -1,0 +1,217 @@
+Dataset,Layer,Class ID,Class,Mechanism,Branch,Weighted Sum,Samples,Mean
+DS125frame,/stage1_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Horizontal,258.2946790456772,785,0.3290378077014996
+DS125frame,/stage1_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Local,272.03899839520454,785,0.3465464947709612
+DS125frame,/stage1_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Vertical,254.66631251573563,785,0.3244156847334212
+DS125frame,/stage1_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Horizontal,128.91102850437164,391,0.3296957250751193
+DS125frame,/stage1_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Local,132.06190267205238,391,0.3377542267827427
+DS125frame,/stage1_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Vertical,130.02706360816956,391,0.3325500348035027
+DS125frame,/stage1_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Horizontal,118.84702289104462,356,0.3338399519411366
+DS125frame,/stage1_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Local,117.33506917953493,356,0.3295928909537498
+DS125frame,/stage1_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Vertical,119.81791162490843,356,0.3365671674856978
+DS125frame,/stage1_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Horizontal,101.60683128237724,305,0.3331371517454992
+DS125frame,/stage1_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Local,101.6049417257309,305,0.3331309564778062
+DS125frame,/stage1_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Vertical,101.78822833299635,305,0.3337318961737586
+DS125frame,/stage1_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Horizontal,235.8121600151062,700,0.3368745143072946
+DS125frame,/stage1_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Local,231.8675086796284,700,0.3312392981137548
+DS125frame,/stage1_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Vertical,232.32033064961436,700,0.3318861866423062
+DS125frame,/stage1_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Horizontal,143.1752994954586,425,0.3368830576363731
+DS125frame,/stage1_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Local,139.4065079391003,425,0.328015312797883
+DS125frame,/stage1_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Vertical,142.41819393634796,425,0.335101632791407
+DS125frame,/stage1_details/0/direction_gate,0,Jamming Attack,Directional Gate,Gate,422.53749781847,785,0.538264328431172
+DS125frame,/stage1_details/0/direction_gate,1,No Drone Signal,Directional Gate,Gate,191.53199994564056,391,0.4898516622650654
+DS125frame,/stage1_details/0/direction_gate,2,Malicious Drone Only,Directional Gate,Gate,172.62175834178925,356,0.4848925796117675
+DS125frame,/stage1_details/0/direction_gate,3,Normal Communication,Directional Gate,Gate,147.8219932615757,305,0.4846622729887728
+DS125frame,/stage1_details/0/direction_gate,4,Deauthentication Attack,Directional Gate,Gate,341.80086785554886,700,0.4882869540793555
+DS125frame,/stage1_details/0/direction_gate,5,Physical Attack,Directional Gate,Gate,206.87315091490743,425,0.4867603550938999
+DS125frame,/stage2_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Horizontal,263.1857773065567,785,0.3352685061230022
+DS125frame,/stage2_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Local,263.1405209302902,785,0.3352108546882678
+DS125frame,/stage2_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Vertical,258.6737036705017,785,0.3295206416184735
+DS125frame,/stage2_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Horizontal,129.8923019170761,391,0.3322053757469977
+DS125frame,/stage2_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Local,131.94772124290466,391,0.3374622026672753
+DS125frame,/stage2_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Vertical,129.1599709391594,391,0.3303324064940138
+DS125frame,/stage2_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Horizontal,118.0986020565033,356,0.3317376462261328
+DS125frame,/stage2_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Local,120.66345608234406,356,0.338942292366135
+DS125frame,/stage2_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Vertical,117.23794662952425,356,0.3293200748020343
+DS125frame,/stage2_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Horizontal,101.34081479907036,305,0.332264966554329
+DS125frame,/stage2_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Local,103.38394874334335,305,0.3389637663716175
+DS125frame,/stage2_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Vertical,100.27524083852768,305,0.3287712814377956
+DS125frame,/stage2_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Horizontal,232.8232408761978,700,0.3326046298231397
+DS125frame,/stage2_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Local,237.31161826848984,700,0.339016597526414
+DS125frame,/stage2_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Vertical,229.8651433289051,700,0.3283787761841502
+DS125frame,/stage2_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Horizontal,141.27927234768867,425,0.3324218172886792
+DS125frame,/stage2_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Local,144.58445391058922,425,0.3401987150837393
+DS125frame,/stage2_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Vertical,139.13627183437347,425,0.3273794631397023
+DS125frame,/stage2_details/0/direction_gate,0,Jamming Attack,Directional Gate,Gate,399.96499383449554,785,0.5095095462859816
+DS125frame,/stage2_details/0/direction_gate,1,No Drone Signal,Directional Gate,Gate,192.96816638112068,391,0.4935247222023546
+DS125frame,/stage2_details/0/direction_gate,2,Malicious Drone Only,Directional Gate,Gate,175.79278695583344,356,0.4937999633590826
+DS125frame,/stage2_details/0/direction_gate,3,Normal Communication,Directional Gate,Gate,150.9348609149456,305,0.4948683964424446
+DS125frame,/stage2_details/0/direction_gate,4,Deauthentication Attack,Directional Gate,Gate,348.00232711434364,700,0.4971461815919195
+DS125frame,/stage2_details/0/direction_gate,5,Physical Attack,Directional Gate,Gate,210.73854476213452,425,0.4958553994403166
+DS125frame,/stage3_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Horizontal,263.3847094476223,785,0.3355219228632131
+DS125frame,/stage3_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Local,253.0776153802872,785,0.3223918667264804
+DS125frame,/stage3_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Vertical,268.537704795599,785,0.3420862481472598
+DS125frame,/stage3_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Horizontal,129.8766187131405,391,0.3321652652509987
+DS125frame,/stage3_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Local,137.39814430475235,391,0.351401903592717
+DS125frame,/stage3_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Vertical,123.72524750232697,391,0.3164328580622173
+DS125frame,/stage3_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Horizontal,118.3424746990204,356,0.3324226817388213
+DS125frame,/stage3_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Local,124.52818048000336,356,0.3497982597752903
+DS125frame,/stage3_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Vertical,113.12935483455658,356,0.3177790866139229
+DS125frame,/stage3_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Horizontal,100.40879890322684,305,0.3292091767318913
+DS125frame,/stage3_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Local,107.90421858429907,305,0.3537843232272101
+DS125frame,/stage3_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Vertical,96.68698924779892,305,0.3170065221239309
+DS125frame,/stage3_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Horizontal,233.0567691624165,700,0.3329382416605949
+DS125frame,/stage3_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Local,240.4135127365589,700,0.3434478753379413
+DS125frame,/stage3_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Vertical,226.529733389616,700,0.3236139048423085
+DS125frame,/stage3_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Horizontal,140.8458740413189,425,0.3314020565678091
+DS125frame,/stage3_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Local,148.8130568265915,425,0.3501483690037447
+DS125frame,/stage3_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Vertical,135.3410736322403,425,0.3184495850170359
+DS125frame,/stage3_details/0/direction_gate,0,Jamming Attack,Directional Gate,Gate,397.8947423696518,785,0.5068722832734418
+DS125frame,/stage3_details/0/direction_gate,1,No Drone Signal,Directional Gate,Gate,191.5423721969128,391,0.4898781897619252
+DS125frame,/stage3_details/0/direction_gate,2,Malicious Drone Only,Directional Gate,Gate,175.00389695167542,356,0.4915839802013354
+DS125frame,/stage3_details/0/direction_gate,3,Normal Communication,Directional Gate,Gate,150.4737628698349,305,0.4933565995732292
+DS125frame,/stage3_details/0/direction_gate,4,Deauthentication Attack,Directional Gate,Gate,344.47367799282074,700,0.4921052542754582
+DS125frame,/stage3_details/0/direction_gate,5,Physical Attack,Directional Gate,Gate,210.95556569099423,425,0.4963660369199865
+DS500frame,/stage1_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Horizontal,64.49061366915703,197,0.3273635211632336
+DS500frame,/stage1_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Local,68.84815791249275,197,0.3494830350887957
+DS500frame,/stage1_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Vertical,63.66122856736183,197,0.3231534445043748
+DS500frame,/stage1_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Horizontal,30.123317182064056,91,0.3310254635391654
+DS500frame,/stage1_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Local,30.308606922626492,91,0.333061614534357
+DS500frame,/stage1_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Vertical,30.56807589530945,91,0.3359129219264774
+DS500frame,/stage1_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Horizontal,29.000309258699417,87,0.3333368880310278
+DS500frame,/stage1_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Local,28.681880712509155,87,0.3296767897989558
+DS500frame,/stage1_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Vertical,29.31780579686165,87,0.3369862735271454
+DS500frame,/stage1_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Horizontal,22.62775945663452,68,0.3327611684799194
+DS500frame,/stage1_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Local,22.64818432927132,68,0.3330615342539899
+DS500frame,/stage1_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Vertical,22.724058240652084,68,0.334177327068413
+DS500frame,/stage1_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Horizontal,67.69697457551956,202,0.3351335375025721
+DS500frame,/stage1_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Local,67.41027718782425,202,0.3337142435040804
+DS500frame,/stage1_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Vertical,66.89274632930756,202,0.3311522095510275
+DS500frame,/stage1_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Horizontal,33.23512238264084,99,0.335708306895362
+DS500frame,/stage1_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Local,32.55566534399986,99,0.3288451044848471
+DS500frame,/stage1_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Vertical,33.20921403169632,99,0.3354466063807709
+DS500frame,/stage1_details/0/direction_gate,0,Jamming Attack,Directional Gate,Gate,106.4777399301529,197,0.5404961417774259
+DS500frame,/stage1_details/0/direction_gate,1,No Drone Signal,Directional Gate,Gate,44.015371173620224,91,0.4836853975123101
+DS500frame,/stage1_details/0/direction_gate,2,Malicious Drone Only,Directional Gate,Gate,42.11500731110573,87,0.4840805438058129
+DS500frame,/stage1_details/0/direction_gate,3,Normal Communication,Directional Gate,Gate,32.95399850606918,68,0.4846176250892527
+DS500frame,/stage1_details/0/direction_gate,4,Deauthentication Attack,Directional Gate,Gate,99.07550886273384,202,0.4904728161521477
+DS500frame,/stage1_details/0/direction_gate,5,Physical Attack,Directional Gate,Gate,48.10890394449234,99,0.4859485246918418
+DS500frame,/stage2_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Horizontal,65.89262908697128,197,0.3344803506952857
+DS500frame,/stage2_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Local,65.963294506073,197,0.3348390584064619
+DS500frame,/stage2_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Vertical,65.14407846331596,197,0.3306806013366292
+DS500frame,/stage2_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Horizontal,30.19111314415932,91,0.3317704741116408
+DS500frame,/stage2_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Local,30.74976253509521,91,0.3379094784076397
+DS500frame,/stage2_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Vertical,30.059124320745468,91,0.3303200474807194
+DS500frame,/stage2_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Horizontal,28.85418409109116,87,0.3316572884033466
+DS500frame,/stage2_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Local,29.487586051225662,87,0.3389377707037432
+DS500frame,/stage2_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Vertical,28.658225625753403,87,0.3294048922500391
+DS500frame,/stage2_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Horizontal,22.56873345375061,68,0.3318931390257442
+DS500frame,/stage2_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Local,23.00991752743721,68,0.3383811401093707
+DS500frame,/stage2_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Vertical,22.42134901881218,68,0.329725720864885
+DS500frame,/stage2_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Horizontal,67.09937304258347,202,0.3321751140721953
+DS500frame,/stage2_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Local,68.40958812832832,202,0.338661327367962
+DS500frame,/stage2_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Vertical,66.49104118347168,202,0.3291635702152063
+DS500frame,/stage2_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Horizontal,32.87542298436165,99,0.3320749796400166
+DS500frame,/stage2_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Local,33.5942647755146,99,0.3393360078334808
+DS500frame,/stage2_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Vertical,32.53031462430954,99,0.3285890366091872
+DS500frame,/stage2_details/0/direction_gate,0,Jamming Attack,Directional Gate,Gate,100.31339207291605,197,0.509205035903127
+DS500frame,/stage2_details/0/direction_gate,1,No Drone Signal,Directional Gate,Gate,44.842624843120575,91,0.4927760971771491
+DS500frame,/stage2_details/0/direction_gate,2,Malicious Drone Only,Directional Gate,Gate,42.902915328741074,87,0.4931369578016215
+DS500frame,/stage2_details/0/direction_gate,3,Normal Communication,Directional Gate,Gate,33.55330094695091,68,0.4934308962786899
+DS500frame,/stage2_details/0/direction_gate,4,Deauthentication Attack,Directional Gate,Gate,100.3748663663864,202,0.4969052790415169
+DS500frame,/stage2_details/0/direction_gate,5,Physical Attack,Directional Gate,Gate,48.87488082051277,99,0.4936856648536644
+DS500frame,/stage3_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Horizontal,66.10672137141228,197,0.3355671135604684
+DS500frame,/stage3_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Local,63.70872589945793,197,0.3233945477129844
+DS500frame,/stage3_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Vertical,67.18455508351326,197,0.3410383506777323
+DS500frame,/stage3_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Horizontal,30.219890236854557,91,0.3320867058995005
+DS500frame,/stage3_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Local,31.96903982758522,91,0.3513081299734639
+DS500frame,/stage3_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Vertical,28.811069935560223,91,0.3166051641270354
+DS500frame,/stage3_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Horizontal,28.90986385941505,87,0.3322972857404029
+DS500frame,/stage3_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Local,30.465087890625,87,0.3501734240301724
+DS500frame,/stage3_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Vertical,27.625044971704483,87,0.3175292525483273
+DS500frame,/stage3_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Horizontal,22.48143729567528,68,0.3306093719952246
+DS500frame,/stage3_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Local,23.96370181441307,68,0.3524073796237216
+DS500frame,/stage3_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Vertical,21.55486088991165,68,0.3169832483810537
+DS500frame,/stage3_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Horizontal,67.4224671125412,202,0.3337745896660455
+DS500frame,/stage3_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Local,69.40671175718307,202,0.3435975829563518
+DS500frame,/stage3_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Vertical,65.1708236336708,202,0.3226278397706476
+DS500frame,/stage3_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Horizontal,32.86971712112427,99,0.3320173446578209
+DS500frame,/stage3_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Local,34.79884800314903,99,0.3515035151833235
+DS500frame,/stage3_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Vertical,31.33143550157547,99,0.3164791464805603
+DS500frame,/stage3_details/0/direction_gate,0,Jamming Attack,Directional Gate,Gate,99.48631873726843,197,0.5050066940978094
+DS500frame,/stage3_details/0/direction_gate,1,No Drone Signal,Directional Gate,Gate,44.56677863001824,91,0.4897448201100904
+DS500frame,/stage3_details/0/direction_gate,2,Malicious Drone Only,Directional Gate,Gate,42.65389451384544,87,0.4902746495844304
+DS500frame,/stage3_details/0/direction_gate,3,Normal Communication,Directional Gate,Gate,33.4708788394928,68,0.4922188064631294
+DS500frame,/stage3_details/0/direction_gate,4,Deauthentication Attack,Directional Gate,Gate,99.18887144327164,202,0.4910340170458992
+DS500frame,/stage3_details/0/direction_gate,5,Physical Attack,Directional Gate,Gate,49.06691235303879,99,0.4956253773034221
+DS64frame,/stage1_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Horizontal,76.31638658046722,231,0.3303739678808104
+DS64frame,/stage1_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Local,79.50580939650536,231,0.3441809930584647
+DS64frame,/stage1_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Vertical,75.17780342698097,231,0.3254450364804371
+DS64frame,/stage1_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Horizontal,39.02708312869072,119,0.3279586817537035
+DS64frame,/stage1_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Local,40.78855767846108,119,0.3427609888946308
+DS64frame,/stage1_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Vertical,39.18436044454575,119,0.3292803398701323
+DS64frame,/stage1_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Horizontal,35.418546199798584,106,0.3341372282999866
+DS64frame,/stage1_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Local,34.938112616539,106,0.3296048360050849
+DS64frame,/stage1_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Vertical,35.643339931964874,106,0.3362579238864611
+DS64frame,/stage1_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Horizontal,35.57714131474495,107,0.3324966478013547
+DS64frame,/stage1_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Local,35.751177072525024,107,0.3341231502105142
+DS64frame,/stage1_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Vertical,35.671684950590134,107,0.3333802331830853
+DS64frame,/stage1_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Horizontal,87.69348511099815,261,0.3359903644099546
+DS64frame,/stage1_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Local,86.83979019522667,261,0.3327195026637037
+DS64frame,/stage1_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Vertical,86.46672675013542,261,0.3312901408051165
+DS64frame,/stage1_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Horizontal,48.83087292313576,145,0.3367646408492121
+DS64frame,/stage1_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Local,47.60809051990509,145,0.3283316587579661
+DS64frame,/stage1_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Vertical,48.56103378534317,145,0.3349036812782288
+DS64frame,/stage1_details/0/direction_gate,0,Jamming Attack,Directional Gate,Gate,124.0618972182274,231,0.5370644901221965
+DS64frame,/stage1_details/0/direction_gate,1,No Drone Signal,Directional Gate,Gate,58.90748965740204,119,0.4950209214907734
+DS64frame,/stage1_details/0/direction_gate,2,Malicious Drone Only,Directional Gate,Gate,51.31662994623184,106,0.4841191504361494
+DS64frame,/stage1_details/0/direction_gate,3,Normal Communication,Directional Gate,Gate,51.6258744597435,107,0.482484808034986
+DS64frame,/stage1_details/0/direction_gate,4,Deauthentication Attack,Directional Gate,Gate,127.47802343964575,261,0.4884215457457692
+DS64frame,/stage1_details/0/direction_gate,5,Physical Attack,Directional Gate,Gate,70.50374203920364,145,0.4862327037186458
+DS64frame,/stage2_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Horizontal,77.59098210930824,231,0.3358916974428928
+DS64frame,/stage2_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Local,77.4477271437645,231,0.3352715460769025
+DS64frame,/stage2_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Vertical,75.96129074692726,231,0.3288367564802046
+DS64frame,/stage2_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Horizontal,39.5662627518177,119,0.3324896029564513
+DS64frame,/stage2_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Local,40.19890037178993,119,0.3378058854772263
+DS64frame,/stage2_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Vertical,39.23483890295029,119,0.3297045285962209
+DS64frame,/stage2_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Horizontal,35.18315535783768,106,0.3319165599796007
+DS64frame,/stage2_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Local,35.92124152183533,106,0.3388796369984465
+DS64frame,/stage2_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Vertical,34.89560180902481,106,0.3292037906511774
+DS64frame,/stage2_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Horizontal,35.54617461562157,107,0.3322072393983324
+DS64frame,/stage2_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Local,36.25288787484169,107,0.3388120362134737
+DS64frame,/stage2_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Vertical,35.20094069838524,107,0.3289807541905162
+DS64frame,/stage2_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Horizontal,86.83274656534195,261,0.3326925155760228
+DS64frame,/stage2_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Local,88.3687473833561,261,0.3385775761814409
+DS64frame,/stage2_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Vertical,85.79850795865059,261,0.3287299155503854
+DS64frame,/stage2_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Horizontal,48.23554864525795,145,0.3326589561741928
+DS64frame,/stage2_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Local,49.28693211078644,145,0.3399098766261134
+DS64frame,/stage2_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Vertical,47.47752138972282,145,0.3274311819980884
+DS64frame,/stage2_details/0/direction_gate,0,Jamming Attack,Directional Gate,Gate,117.7852708697319,231,0.509892947488017
+DS64frame,/stage2_details/0/direction_gate,1,No Drone Signal,Directional Gate,Gate,58.74462589621544,119,0.4936523184555919
+DS64frame,/stage2_details/0/direction_gate,2,Malicious Drone Only,Directional Gate,Gate,52.28454595804215,106,0.4932504335664353
+DS64frame,/stage2_details/0/direction_gate,3,Normal Communication,Directional Gate,Gate,52.9574331343174,107,0.4949292816291346
+DS64frame,/stage2_details/0/direction_gate,4,Deauthentication Attack,Directional Gate,Gate,129.7950041592121,261,0.4972988665103912
+DS64frame,/stage2_details/0/direction_gate,5,Physical Attack,Directional Gate,Gate,71.8003379702568,145,0.4951747446224607
+DS64frame,/stage3_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Horizontal,77.43589752912521,231,0.3352203356239187
+DS64frame,/stage3_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Local,74.36947536468506,231,0.3219457807995024
+DS64frame,/stage3_details/0/branch_weights,0,Jamming Attack,Adaptive Weight,Vertical,79.19462841749191,231,0.3428338892532117
+DS64frame,/stage3_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Horizontal,39.515433967113495,119,0.3320624703118781
+DS64frame,/stage3_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Local,41.845816135406494,119,0.3516455137429117
+DS64frame,/stage3_details/0/branch_weights,1,No Drone Signal,Adaptive Weight,Vertical,37.638753443956375,119,0.3162920457475325
+DS64frame,/stage3_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Horizontal,35.25731259584427,106,0.3326161565645685
+DS64frame,/stage3_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Local,36.97036230564117,106,0.3487770028834073
+DS64frame,/stage3_details/0/branch_weights,2,Malicious Drone Only,Adaptive Weight,Vertical,33.77233010530472,106,0.3186068877858936
+DS64frame,/stage3_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Horizontal,35.20233625173569,107,0.3289937967451933
+DS64frame,/stage3_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Local,37.66403138637543,107,0.3520002933306114
+DS64frame,/stage3_details/0/branch_weights,3,Normal Communication,Adaptive Weight,Vertical,34.13363388180733,107,0.3190059241290404
+DS64frame,/stage3_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Horizontal,86.92293402552605,261,0.3330380614004829
+DS64frame,/stage3_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Local,89.44804310798645,261,0.34271280884286
+DS64frame,/stage3_details/0/branch_weights,4,Deauthentication Attack,Adaptive Weight,Vertical,84.62903094291687,261,0.3242491607008309
+DS64frame,/stage3_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Horizontal,48.07884874939919,145,0.3315782672372357
+DS64frame,/stage3_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Local,50.876809895038605,145,0.3508745510002662
+DS64frame,/stage3_details/0/branch_weights,5,Physical Attack,Adaptive Weight,Vertical,46.04434233903885,145,0.3175471885450955
+DS64frame,/stage3_details/0/direction_gate,0,Jamming Attack,Directional Gate,Gate,117.47944414615633,231,0.5085690222777329
+DS64frame,/stage3_details/0/direction_gate,1,No Drone Signal,Directional Gate,Gate,58.35403338074684,119,0.4903700284096373
+DS64frame,/stage3_details/0/direction_gate,2,Malicious Drone Only,Directional Gate,Gate,52.196141481399536,106,0.4924164290698069
+DS64frame,/stage3_details/0/direction_gate,3,Normal Communication,Directional Gate,Gate,52.67743510007858,107,0.4923124775708278
+DS64frame,/stage3_details/0/direction_gate,4,Deauthentication Attack,Directional Gate,Gate,128.3854684829712,261,0.4918983466780505
+DS64frame,/stage3_details/0/direction_gate,5,Physical Attack,Directional Gate,Gate,72.33217769861221,145,0.4988426048180153

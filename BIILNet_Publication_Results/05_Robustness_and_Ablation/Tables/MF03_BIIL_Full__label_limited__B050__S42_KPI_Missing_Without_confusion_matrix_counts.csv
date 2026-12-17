@@ -1,0 +1,5 @@
+True Class,Benign,Pulse,Single Tone,Wideband
+Benign,1800,0,0,0
+Pulse,0,1797,0,3
+Single Tone,102,386,1280,32
+Wideband,2,0,0,1798

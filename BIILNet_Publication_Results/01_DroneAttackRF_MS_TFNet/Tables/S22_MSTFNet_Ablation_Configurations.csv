@@ -1,0 +1,7 @@
+ID,Variant,Parameters,MMACs,MFLOPs (Conv/Linear),Embedding
+A0,Complete MS-TFNet,210670,109.78592,219.57184,128
+A1,w/o Directional Extraction,211438,110.594624,221.189248,128
+A2,w/o Cross-Direction Gating,181614,90.137408,180.274816,128
+A3,w/o Adaptive Weighting,195710,109.771584,219.543168,128
+A4,w/o Statistical Pooling,186094,109.761344,219.522688,128
+A5,w/o Hierarchical Aggregation,186094,109.761344,219.522688,128

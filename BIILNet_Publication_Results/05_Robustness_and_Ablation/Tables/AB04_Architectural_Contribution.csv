@@ -1,0 +1,11 @@
+Regime,ID,Complete F1 Contribution (pp),RF Missing F1 Contribution (pp),KPI Missing F1 Contribution (pp),Configuration
+data_limited,A01,0.8809,-16.4265,24.0875,Without RF Pretraining
+data_limited,A02,1.3843,16.7561,9.1783,Without Shared-Private
+data_limited,A03,2.6559,9.8755,9.7592,Without Bidirectional Prediction
+data_limited,A04,-0.2909,3.5313,2.578,Without Adaptive Fusion
+data_limited,A05,0.0,1.6963,0.4524,Without Feature Imputation
+label_limited,A01,2.6101,35.605,69.279,Without RF Pretraining
+label_limited,A02,0.0,39.0378,7.8218,Without Shared-Private
+label_limited,A03,0.0417,48.0049,11.431,Without Bidirectional Prediction
+label_limited,A04,0.1945,39.9101,2.448,Without Adaptive Fusion
+label_limited,A05,0.0,25.1513,2.2588,Without Feature Imputation

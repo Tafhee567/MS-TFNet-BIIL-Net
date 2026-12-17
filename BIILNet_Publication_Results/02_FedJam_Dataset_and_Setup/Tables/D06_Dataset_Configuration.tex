@@ -1,0 +1,74 @@
+\begin{tabular}{ll}
+\toprule
+Property & Value \\
+\midrule
+framework & BIIL-Net \\
+source\_dataset & DroneAttackRF \\
+target\_dataset & FedJam \\
+training\_mechanism & centralized \\
+federated\_learning & False \\
+original\_fedjam\_model & False \\
+source\_retraining & False \\
+local\_inventory\_identifier & local-inventory-sha256:8941fa645759b79076bc77e3b2a972d8f5b3658f846cdb48bc32d5c5cb631826 \\
+official\_hf\_revision & -- \\
+prepared\_content\_fingerprint & 421df749089a9231f313a6a3a4636b8ae9cf8060f3fbf763e0921edd608f30ee \\
+partition\_fingerprint & 0b2c2823374d0d6a73ba5cb925fa981adb78b90947fca5b14b073a67bd68d458 \\
+partition\_method & class\_balance\_optimized\_group\_shuffle\_split \\
+partition\_seed & 42 \\
+validation\_fraction\_target & 0.1500 \\
+validation\_fraction\_actual & 0.1499 \\
+original\_observations & 36000 \\
+training\_observations & 23754 \\
+validation\_observations & 4188 \\
+testing\_observations & 7200 \\
+invalid\_training\_observations & 0 \\
+training\_test\_overlap\_exclusions & 853 \\
+conflicting\_training\_pairs\_removed & 0 \\
+duplicate\_training\_pairs\_removed & 5 \\
+test\_duplicate\_pairs\_retained & 0 \\
+test\_conflicting\_pair\_groups\_retained & 0 \\
+official\_test\_preserved & True \\
+exact\_modality\_overlap\_controlled & True \\
+recording\_level\_independence\_verified & False \\
+near\_duplicate\_independence\_verified & False \\
+rf\_input\_shape & [3, 208, 288] \\
+rf\_embedding\_dimension & 128 \\
+rf\_cache\_enabled & True \\
+kpi\_input\_shape & [256, 5] \\
+number\_of\_classes & 4 \\
+class\_names & ["benign", "pulse", "single\_tone", "wideband"] \\
+data\_budgets & [1, 5, 10, 25, 50, 100] \\
+experimental\_seeds & [42, 123, 2026] \\
+budget\_rounding & classwise\_floor\_minimum\_one \\
+validation\_labels\_in\_budget & False \\
+budget\_selection & simulated\_class\_stratified\_label\_selection \\
+unlabelled\_target\_value & -100 \\
+test\_loader\_default & False \\
+normalization\_file & normalization.json \\
+partition\_file & partitions.npz \\
+label\_mapping.0 & 0 \\
+label\_mapping.1 & 1 \\
+label\_mapping.2 & 2 \\
+label\_mapping.3 & 3 \\
+experimental\_configuration.seed & 42 \\
+experimental\_configuration.batch\_size & 64 \\
+experimental\_configuration.epochs & 200 \\
+experimental\_configuration.learning\_rate & 0.0010 \\
+experimental\_configuration.minimum\_learning\_rate & 0.0000 \\
+experimental\_configuration.weight\_decay & 0.0001 \\
+experimental\_configuration.early\_stopping\_patience & 15 \\
+experimental\_configuration.optimizer & AdamW \\
+experimental\_configuration.scheduler & CosineAnnealingLR \\
+experimental\_configuration.criterion & CrossEntropyLoss \\
+experimental\_configuration.selection\_metric & validation\_macro\_f1 \\
+experimental\_configuration.selection\_tiebreaker & validation\_loss \\
+experimental\_configuration.num\_workers & 0 \\
+experimental\_configuration.pin\_memory & True \\
+experimental\_configuration.source\_input\_shape & [3, 208, 288] \\
+experimental\_configuration.data\_budgets & [1, 5, 10, 25, 50, 100] \\
+experimental\_configuration.experimental\_seeds & [42, 123, 2026] \\
+experimental\_configuration.training\_mechanism & centralized \\
+experimental\_configuration.federated\_learning & False \\
+experimental\_configuration.original\_fedjam\_model & False \\
+\bottomrule
+\end{tabular}

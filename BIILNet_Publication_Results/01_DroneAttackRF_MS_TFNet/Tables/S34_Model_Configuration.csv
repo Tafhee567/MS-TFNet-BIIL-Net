@@ -1,0 +1,85 @@
+Property,Value
+model_name,MS-TFNet
+model_version,V1
+full_name,Multi-Scale Time-Frequency Network
+dataset,DroneAttackRF
+selected_subset,DS64frame
+partition_fingerprint,4703ef5d0f052a2a59feddd92c1b565c31ce39397d3ea24debba9798702076dc
+seed,42
+input_shape,"[3, 208, 288]"
+number_of_classes,6
+model_kwargs.in_channels,3
+model_kwargs.stem_channels,24
+model_kwargs.stage_channels,"[32, 64, 96]"
+model_kwargs.stage_depths,"[1, 1, 1]"
+model_kwargs.embedding_dim,128
+model_kwargs.num_classes,6
+model_kwargs.directional_kernel,7
+model_kwargs.local_kernel,3
+model_kwargs.reduction,4
+model_kwargs.dropout,0.2
+model_kwargs.pooling_eps,1e-06
+class_mapping.0,Jamming Attack
+class_mapping.1,No Drone Signal
+class_mapping.2,Malicious Drone Only
+class_mapping.3,Normal Communication
+class_mapping.4,Deauthentication Attack
+class_mapping.5,Physical Attack
+architecture.stem_channels,24
+architecture.stage_channels,"[32, 64, 96]"
+architecture.stage_depths,"[1, 1, 1]"
+architecture.directional_kernels,"[[1, 7], [7, 1]]"
+architecture.local_kernel,"[3, 3]"
+architecture.depthwise_directional_convolutions,True
+architecture.cross_direction_interaction,True
+architecture.interaction_gate,continuous_sigmoid
+architecture.adaptive_branch_weighting,channelwise_softmax
+architecture.residual_refinement,True
+architecture.hierarchical_statistical_aggregation,True
+architecture.statistical_pooling,"[""mean"", ""standard_deviation""]"
+architecture.aggregated_feature_dimension,384
+architecture.embedding_dimension,128
+architecture.activation,SiLU
+architecture.convolutional_normalization,BatchNorm2d
+architecture.embedding_normalization,LayerNorm
+architecture.classifier_dropout,0.2
+architecture.pooling_epsilon,1e-06
+complexity.total_parameters,210670
+complexity.trainable_parameters,210670
+complexity.encoder_parameters,209896
+complexity.classifier_parameters,774
+complexity.fp32_parameter_size_mib,0.8036422729492188
+complexity.fp32_parameters_and_buffers_mib,0.8127593994140625
+complexity.conv_linear_MACs_per_image,109785920
+complexity.approx_conv_linear_FLOPs_per_image,219571840
+complexity.full_model_FLOPs_measured,False
+classification.training_output,raw_logits
+classification.initial_loss,CrossEntropyLoss
+classification.inference_rule,argmax
+classification.probability_function,softmax
+classification.manual_detection_threshold,False
+classification.hard_attention_threshold,False
+classification.confidence_threshold,False
+classification.unknown_attack_rejection,False
+classification.classification_scope,closed_set_six_class
+verification.forward_pass,True
+verification.backward_pass,True
+verification.missing_gradient_tensors,0
+verification.nonfinite_gradient_tensors,0
+verification.zero_gradient_tensors,0
+verification.independent_encoder,True
+verification.batch_test_size,64
+verification.batch_test_passed,True
+verification.batch_test_peak_allocated_mib,1436.0654296875
+verification.batch_test_peak_reserved_mib,2612.0
+verification.batch_test_error,
+verification.architecture_approved,True
+research_constraints.pretrained_external_backbone,False
+research_constraints.baseline_reproduction,False
+research_constraints.model_trained,False
+research_constraints.optimizer_step_performed,False
+research_constraints.validation_used_for_optimization,False
+research_constraints.test_used_for_optimization,False
+research_constraints.recording_independence_verified,False
+research_constraints.physical_axis_conventions_verified,False
+research_constraints.architectural_novelty_established,False

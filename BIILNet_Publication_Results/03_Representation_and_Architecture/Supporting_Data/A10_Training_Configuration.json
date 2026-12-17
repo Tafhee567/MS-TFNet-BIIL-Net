@@ -1,0 +1,44 @@
+{
+    "seed": 42,
+    "batch_size": 64,
+    "epochs": 200,
+    "learning_rate": 0.001,
+    "minimum_learning_rate": 1e-06,
+    "weight_decay": 0.0001,
+    "early_stopping_patience": 15,
+    "optimizer": "AdamW",
+    "scheduler": "CosineAnnealingLR",
+    "criterion": "CrossEntropyLoss",
+    "selection_metric": "validation_macro_f1",
+    "selection_tiebreaker": "validation_loss",
+    "num_workers": 0,
+    "pin_memory": true,
+    "source_input_shape": [
+        3,
+        208,
+        288
+    ],
+    "data_budgets": [
+        1,
+        5,
+        10,
+        25,
+        50,
+        100
+    ],
+    "experimental_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "training_mechanism": "centralized",
+    "federated_learning": false,
+    "original_fedjam_model": false,
+    "rf_learning_rate": 0.0001,
+    "new_modules_learning_rate": 0.001,
+    "gradient_clip_norm": 5.0,
+    "rf_encoder_frozen": false,
+    "kpi_encoder_frozen": false,
+    "training_stage": 19,
+    "held_out_evaluation_stage": 20
+}

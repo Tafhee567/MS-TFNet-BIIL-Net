@@ -1,0 +1,17 @@
+Representation,Expected shape,Actual shape,Finite values,Status
+rf_embedding,"(8, 128)","(8, 128)",True,PASS
+kpi_embedding,"(8, 128)","(8, 128)",True,PASS
+shared_rf,"(8, 64)","(8, 64)",True,PASS
+private_rf,"(8, 64)","(8, 64)",True,PASS
+shared_kpi,"(8, 64)","(8, 64)",True,PASS
+private_kpi,"(8, 64)","(8, 64)",True,PASS
+predicted_rf,"(8, 64)","(8, 64)",True,PASS
+predicted_kpi,"(8, 64)","(8, 64)",True,PASS
+reconstructed_rf,"(8, 128)","(8, 128)",True,PASS
+reconstructed_kpi,"(8, 128)","(8, 128)",True,PASS
+residual_rf,"(8, 64)","(8, 64)",True,PASS
+residual_kpi,"(8, 64)","(8, 64)",True,PASS
+fusion_input,"(8, 518)","(8, 518)",True,PASS
+fused,"(8, 128)","(8, 128)",True,PASS
+modality_weights,"(8, 2)","(8, 2)",True,PASS
+logits,"(8, 4)","(8, 4)",True,PASS

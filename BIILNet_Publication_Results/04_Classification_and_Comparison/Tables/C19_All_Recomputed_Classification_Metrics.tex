@@ -1,0 +1,64 @@
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Experiment & Samples & Accuracy (\%) & Macro Precision (\%) & Macro Recall (\%) & Macro-F1 (\%) & Incorrect Predictions & Macro ROC-AUC & Macro Average Precision \\
+\midrule
+SF04\_DS64frame & 969 & 99.3808 & 99.1180 & 99.2434 & 99.1783 & 6 & 0.9996 & 0.9975 \\
+SF05\_DS64frame\_Filtered & 969 & 99.3808 & 99.1180 & 99.2434 & 99.1783 & 6 & -- & -- \\
+SF05\_DS125frame\_Filtered & 2962 & 95.7799 & 94.5637 & 95.0171 & 94.3017 & 125 & -- & -- \\
+SF05\_DS500frame\_Filtered & 744 & 98.6559 & 98.0867 & 98.0701 & 98.0529 & 10 & -- & -- \\
+Cell20\_Comparative\_Evaluation\_BIIL\_Full\_\_data\_limited\_\_B010\_\_S42 & 7200 & 98.9028 & 98.9045 & 98.9028 & 98.9034 & 79 & 0.9993 & 0.9980 \\
+Cell20\_Comparative\_Evaluation\_BIIL\_Full\_\_label\_limited\_\_B010\_\_S42 & 7200 & 99.9861 & 99.9861 & 99.9861 & 99.9861 & 1 & 1.0000 & 1.0000 \\
+Cell20\_Comparative\_Evaluation\_BIIL\_Scratch\_\_data\_limited\_\_B010\_\_S42 & 7200 & 98.0139 & 98.0713 & 98.0139 & 98.0225 & 143 & 0.9993 & 0.9980 \\
+Cell20\_Comparative\_Evaluation\_Capacity\_Matched\_Concat\_\_data\_limited\_\_B010\_\_S42 & 7200 & 97.4444 & 97.4523 & 97.4444 & 97.4403 & 184 & 0.9979 & 0.9944 \\
+Cell20\_Comparative\_Evaluation\_Capacity\_Matched\_Concat\_\_label\_limited\_\_B010\_\_S42 & 7200 & 99.9167 & 99.9167 & 99.9167 & 99.9167 & 6 & 1.0000 & 1.0000 \\
+Cell20\_Comparative\_Evaluation\_Conventional\_Concat\_\_data\_limited\_\_B010\_\_S42 & 7200 & 98.6389 & 98.6398 & 98.6389 & 98.6378 & 98 & 0.9993 & 0.9980 \\
+Cell20\_Comparative\_Evaluation\_Conventional\_Concat\_\_label\_limited\_\_B010\_\_S42 & 7200 & 99.8889 & 99.8890 & 99.8889 & 99.8889 & 8 & 1.0000 & 1.0000 \\
+Cell20\_Comparative\_Evaluation\_KPI\_Only\_\_data\_limited\_\_B010\_\_S42 & 7200 & 92.6389 & 92.6363 & 92.6389 & 92.5969 & 530 & 0.9918 & 0.9751 \\
+Cell20\_Comparative\_Evaluation\_KPI\_Only\_\_label\_limited\_\_B010\_\_S42 & 7200 & 97.7778 & 97.7854 & 97.7778 & 97.7805 & 160 & 0.9973 & 0.9947 \\
+Cell20\_Comparative\_Evaluation\_RF\_Only\_Pretrained\_\_data\_limited\_\_B010\_\_S42 & 7200 & 93.2500 & 93.3002 & 93.2500 & 93.2467 & 486 & 0.9912 & 0.9769 \\
+Cell20\_Comparative\_Evaluation\_RF\_Only\_Pretrained\_\_label\_limited\_\_B010\_\_S42 & 7200 & 99.7500 & 99.7502 & 99.7500 & 99.7499 & 18 & 1.0000 & 0.9999 \\
+Cell20\_Comparative\_Evaluation\_RF\_Only\_Scratch\_\_data\_limited\_\_B010\_\_S42 & 7200 & 83.4028 & 83.7399 & 83.4028 & 83.3171 & 1195 & 0.9601 & 0.9048 \\
+Cell20\_Test\_Evaluation\_BIIL\_Full\_\_data\_limited\_\_B010\_\_S42 & 7200 & 98.9028 & 98.9045 & 98.9028 & 98.9034 & 79 & 0.9993 & 0.9980 \\
+Cell20\_Test\_Evaluation\_BIIL\_Full\_\_data\_limited\_\_B050\_\_S42 & 7200 & 99.5139 & 99.5165 & 99.5139 & 99.5136 & 35 & 0.9999 & 0.9998 \\
+Cell20\_Test\_Evaluation\_BIIL\_Full\_\_data\_limited\_\_B100\_\_S42 & 7200 & 100.0000 & 100.0000 & 100.0000 & 100.0000 & 0 & 1.0000 & 1.0000 \\
+Cell20\_Test\_Evaluation\_BIIL\_Full\_\_label\_limited\_\_B010\_\_S42 & 7200 & 99.9861 & 99.9861 & 99.9861 & 99.9861 & 1 & 1.0000 & 1.0000 \\
+Cell20\_Test\_Evaluation\_BIIL\_Full\_\_label\_limited\_\_B050\_\_S42 & 7200 & 100.0000 & 100.0000 & 100.0000 & 100.0000 & 0 & 1.0000 & 1.0000 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B010\_\_S42\_Complete & 7200 & 98.9028 & 98.9045 & 98.9028 & 98.9034 & 79 & 0.9993 & 0.9980 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B010\_\_S42\_RF\_Missing\_With & 7200 & 56.3194 & 58.6748 & 56.3194 & 56.1006 & 3145 & 0.8089 & 0.5995 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B010\_\_S42\_RF\_Missing\_Without & 7200 & 55.4583 & 55.5409 & 55.4583 & 54.4044 & 3207 & 0.8090 & 0.5898 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B010\_\_S42\_KPI\_Missing\_With & 7200 & 83.1528 & 86.3802 & 83.1528 & 82.6730 & 1213 & 0.9559 & 0.9035 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B010\_\_S42\_KPI\_Missing\_Without & 7200 & 82.6111 & 84.5261 & 82.6111 & 82.2206 & 1252 & 0.9442 & 0.8725 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B050\_\_S42\_Complete & 7200 & 99.5139 & 99.5165 & 99.5139 & 99.5136 & 35 & 0.9999 & 0.9998 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B050\_\_S42\_RF\_Missing\_With & 7200 & 55.5000 & 60.5422 & 55.5000 & 54.5369 & 3204 & 0.8177 & 0.6201 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B050\_\_S42\_RF\_Missing\_Without & 7200 & 55.5833 & 60.2540 & 55.5833 & 54.6456 & 3198 & 0.8011 & 0.6014 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B050\_\_S42\_KPI\_Missing\_With & 7200 & 79.0694 & 80.5705 & 79.0694 & 77.7841 & 1507 & 0.9320 & 0.8471 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B050\_\_S42\_KPI\_Missing\_Without & 7200 & 78.4444 & 80.0717 & 78.4444 & 77.2162 & 1552 & 0.9276 & 0.8375 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B100\_\_S42\_Complete & 7200 & 100.0000 & 100.0000 & 100.0000 & 100.0000 & 0 & 1.0000 & 1.0000 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B100\_\_S42\_RF\_Missing\_With & 7200 & 62.4722 & 63.9818 & 62.4722 & 60.1707 & 2702 & 0.8116 & 0.6192 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B100\_\_S42\_RF\_Missing\_Without & 7200 & 44.6528 & 65.5675 & 44.6528 & 36.4909 & 3985 & 0.7226 & 0.4976 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B100\_\_S42\_KPI\_Missing\_With & 7200 & 93.8333 & 94.4401 & 93.8333 & 93.6397 & 444 & 0.9774 & 0.9501 \\
+MF03\_BIIL\_Full\_\_data\_limited\_\_B100\_\_S42\_KPI\_Missing\_Without & 7200 & 89.6250 & 91.2205 & 89.6250 & 88.9812 & 747 & 0.9817 & 0.9501 \\
+MF03\_BIIL\_Full\_\_label\_limited\_\_B010\_\_S42\_Complete & 7200 & 99.9861 & 99.9861 & 99.9861 & 99.9861 & 1 & 1.0000 & 1.0000 \\
+MF03\_BIIL\_Full\_\_label\_limited\_\_B010\_\_S42\_RF\_Missing\_With & 7200 & 91.5694 & 92.7295 & 91.5694 & 91.6907 & 607 & 0.9824 & 0.9654 \\
+MF03\_BIIL\_Full\_\_label\_limited\_\_B010\_\_S42\_RF\_Missing\_Without & 7200 & 69.1250 & 73.0174 & 69.1250 & 66.5394 & 2223 & 0.8638 & 0.7249 \\
+MF03\_BIIL\_Full\_\_label\_limited\_\_B010\_\_S42\_KPI\_Missing\_With & 7200 & 99.8611 & 99.8614 & 99.8611 & 99.8611 & 10 & 1.0000 & 0.9999 \\
+MF03\_BIIL\_Full\_\_label\_limited\_\_B010\_\_S42\_KPI\_Missing\_Without & 7200 & 97.6111 & 97.7450 & 97.6111 & 97.6023 & 172 & 0.9994 & 0.9985 \\
+MF03\_BIIL\_Full\_\_label\_limited\_\_B050\_\_S42\_Complete & 7200 & 100.0000 & 100.0000 & 100.0000 & 100.0000 & 0 & 1.0000 & 1.0000 \\
+MF03\_BIIL\_Full\_\_label\_limited\_\_B050\_\_S42\_RF\_Missing\_With & 7200 & 59.4306 & 66.5387 & 59.4306 & 55.9857 & 2921 & 0.7882 & 0.5810 \\
+MF03\_BIIL\_Full\_\_label\_limited\_\_B050\_\_S42\_RF\_Missing\_Without & 7200 & 47.9306 & 44.0102 & 47.9306 & 42.3435 & 3749 & 0.7047 & 0.4712 \\
+MF03\_BIIL\_Full\_\_label\_limited\_\_B050\_\_S42\_KPI\_Missing\_With & 7200 & 99.0000 & 99.0169 & 99.0000 & 98.9993 & 72 & 0.9998 & 0.9994 \\
+MF03\_BIIL\_Full\_\_label\_limited\_\_B050\_\_S42\_KPI\_Missing\_Without & 7200 & 92.7083 & 93.7366 & 92.7083 & 92.3810 & 525 & 0.9930 & 0.9855 \\
+OF03\_Capacity\_Matched\_Concat\_\_Fixed\_Budget\_\_complete & 7200 & 99.4306 & 99.4303 & 99.4306 & 99.4303 & 41 & -- & -- \\
+OF03\_Capacity\_Matched\_Concat\_\_Fixed\_Budget\_\_rf\_missing & 7200 & 45.5139 & 57.7948 & 45.5139 & 40.9109 & 3923 & -- & -- \\
+OF03\_Capacity\_Matched\_Concat\_\_Fixed\_Budget\_\_kpi\_missing & 7200 & 82.2361 & 82.5228 & 82.2361 & 82.2340 & 1279 & -- & -- \\
+OF03\_BIIL\_Full\_\_Fixed\_Budget\_\_complete & 7200 & 98.8750 & 98.8821 & 98.8750 & 98.8730 & 81 & -- & -- \\
+OF03\_BIIL\_Full\_\_Fixed\_Budget\_\_rf\_missing & 7200 & 65.0000 & 69.5689 & 65.0000 & 65.5296 & 2520 & -- & -- \\
+OF03\_BIIL\_Full\_\_Fixed\_Budget\_\_kpi\_missing & 7200 & 75.1944 & 78.7387 & 75.1944 & 74.6705 & 1786 & -- & -- \\
+OF03\_Capacity\_Matched\_Concat\_\_Validation\_Selected\_\_complete & 7200 & 99.4722 & 99.4724 & 99.4722 & 99.4720 & 38 & -- & -- \\
+OF03\_Capacity\_Matched\_Concat\_\_Validation\_Selected\_\_rf\_missing & 7200 & 47.1667 & 58.5462 & 47.1667 & 42.9076 & 3804 & -- & -- \\
+OF03\_Capacity\_Matched\_Concat\_\_Validation\_Selected\_\_kpi\_missing & 7200 & 82.9167 & 82.9702 & 82.9167 & 82.8857 & 1230 & -- & -- \\
+OF03\_BIIL\_Full\_\_Validation\_Selected\_\_complete & 7200 & 99.0972 & 99.0968 & 99.0972 & 99.0970 & 65 & -- & -- \\
+OF03\_BIIL\_Full\_\_Validation\_Selected\_\_rf\_missing & 7200 & 67.6806 & 71.2054 & 67.6806 & 68.1015 & 2327 & -- & -- \\
+OF03\_BIIL\_Full\_\_Validation\_Selected\_\_kpi\_missing & 7200 & 76.7361 & 80.0974 & 76.7361 & 76.3768 & 1675 & -- & -- \\
+\bottomrule
+\end{tabular}

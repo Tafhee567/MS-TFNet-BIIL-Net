@@ -1,0 +1,18 @@
+\begin{tabular}{llrrrr}
+\toprule
+variant & regime & best\_epoch & best\_checkpoint\_successful\_optimizer\_steps & best\_checkpoint\_labelled\_exposures & best\_checkpoint\_unlabelled\_exposures \\
+\midrule
+KPI\_Only & data\_limited & 31 & 1173 & 73302 & 0 \\
+KPI\_Only & label\_limited & 21 & 14035 & 444827 & 0 \\
+RF\_Only\_Pretrained & data\_limited & 21 & 794 & 49754 & 0 \\
+RF\_Only\_Pretrained & label\_limited & 53 & 35436 & 1122936 & 0 \\
+RF\_Only\_Scratch & data\_limited & 61 & 2312 & 144664 & 0 \\
+Conventional\_Concat & data\_limited & 29 & 1099 & 68743 & 0 \\
+Conventional\_Concat & label\_limited & 13 & 8689 & 275429 & 0 \\
+Capacity\_Matched\_Concat & data\_limited & 15 & 566 & 35516 & 0 \\
+Capacity\_Matched\_Concat & label\_limited & 19 & 12702 & 402549 & 0 \\
+BIIL\_Scratch & data\_limited & 21 & 793 & 49749 & 0 \\
+BIIL\_Full & data\_limited & 42 & 1591 & 99523 & 0 \\
+BIIL\_Full & label\_limited & 43 & 28749 & 910788 & 918807 \\
+\bottomrule
+\end{tabular}

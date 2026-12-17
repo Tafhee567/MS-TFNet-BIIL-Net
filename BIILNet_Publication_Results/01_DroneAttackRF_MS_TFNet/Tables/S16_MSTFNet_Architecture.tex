@@ -1,0 +1,14 @@
+\begin{tabular}{llr}
+\toprule
+component & output\_shape & parameters \\
+\midrule
+RF Input & 3 x 208 x 288 & 0 \\
+Convolutional Stem & 24 x 104 x 144 & 696 \\
+Stage I + DFIB & 32 x 52 x 72 & 13256 \\
+Stage II + DFIB & 64 x 26 x 36 & 41360 \\
+Stage III + DFIB & 96 x 13 x 18 & 105048 \\
+Hierarchical Statistical Aggregation & 384 & 0 \\
+Transferable Embedding & 128 & 49536 \\
+Classification Head & 6 & 774 \\
+\bottomrule
+\end{tabular}

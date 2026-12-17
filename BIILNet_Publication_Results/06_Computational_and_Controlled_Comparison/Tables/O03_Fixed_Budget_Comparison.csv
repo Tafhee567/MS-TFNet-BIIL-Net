@@ -1,0 +1,3 @@
+Model,Checkpoint Type,Parameters,Total Optimizer Updates,Selected Checkpoint Step,Total Labelled Exposures,Selected Labelled Exposures,Total Unlabelled Exposures,Accuracy,Precision,Recall,Macro-F1,RF Missing F1,KPI Missing F1
+Capacity_Matched_Concat,Fixed Budget,573116,3000,3000,96000,96000,0,99.43055555555556,99.43028999973112,99.43055555555556,99.43029622053017,40.91094497867888,82.23401565625352
+BIIL_Full,Fixed Budget,572975,3000,3000,96000,96000,96000,98.875,98.88208130894286,98.875,98.87299914255152,65.52956997394273,74.67046544076771

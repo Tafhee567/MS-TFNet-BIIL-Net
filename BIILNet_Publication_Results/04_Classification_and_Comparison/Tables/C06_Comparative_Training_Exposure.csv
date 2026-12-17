@@ -1,0 +1,13 @@
+variant,regime,best_epoch,best_checkpoint_successful_optimizer_steps,best_checkpoint_labelled_exposures,best_checkpoint_unlabelled_exposures
+KPI_Only,data_limited,31,1173,73302,0
+KPI_Only,label_limited,21,14035,444827,0
+RF_Only_Pretrained,data_limited,21,794,49754,0
+RF_Only_Pretrained,label_limited,53,35436,1122936,0
+RF_Only_Scratch,data_limited,61,2312,144664,0
+Conventional_Concat,data_limited,29,1099,68743,0
+Conventional_Concat,label_limited,13,8689,275429,0
+Capacity_Matched_Concat,data_limited,15,566,35516,0
+Capacity_Matched_Concat,label_limited,19,12702,402549,0
+BIIL_Scratch,data_limited,21,793,49749,0
+BIIL_Full,data_limited,42,1591,99523,0
+BIIL_Full,label_limited,43,28749,910788,918807

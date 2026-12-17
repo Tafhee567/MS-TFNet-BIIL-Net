@@ -1,0 +1,6 @@
+Regime,Budget,Accuracy (%),Macro-F1 (%)
+data_limited,10,98.9028,98.9034
+data_limited,50,99.5139,99.5136
+data_limited,100,100.0,100.0
+label_limited,10,99.9861,99.9861
+label_limited,50,100.0,100.0

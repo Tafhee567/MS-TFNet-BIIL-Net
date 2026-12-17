@@ -1,0 +1,7 @@
+ID,Configuration,RF Pretraining,Shared-Private,Bidirectional Prediction,Adaptive Fusion,Feature Imputation,Parameters
+A01,Without RF Pretraining,0,1,1,1,1,572975
+A02,Without Shared-Private,1,0,1,1,1,613295
+A03,Without Bidirectional Prediction,1,1,0,1,0,539311
+A04,Without Adaptive Fusion,1,1,1,0,1,547949
+A05,Without Feature Imputation,1,1,1,1,0,572975
+A06,Complete BIIL-Net,1,1,1,1,1,572975

@@ -1,0 +1,36 @@
+\begin{tabular}{lllrrr}
+\toprule
+layer & layer\_type & output\_shape & parameters & MACs\_per\_image & approx\_arithmetic\_FLOPs \\
+\midrule
+encoder.stem.conv & Conv2d & (1, 24, 104, 144) & 648 & 9704448 & 19408896 \\
+encoder.stage1.downsample.conv & Conv2d & (1, 32, 52, 72) & 6912 & 25878528 & 51757056 \\
+encoder.stage1.blocks.0.directional\_extraction.horizontal.conv & Conv2d & (1, 32, 52, 72) & 224 & 838656 & 1677312 \\
+encoder.stage1.blocks.0.directional\_extraction.vertical.conv & Conv2d & (1, 32, 52, 72) & 224 & 838656 & 1677312 \\
+encoder.stage1.blocks.0.directional\_extraction.local.conv & Conv2d & (1, 32, 52, 72) & 288 & 1078272 & 2156544 \\
+encoder.stage1.blocks.0.cross\_interaction.horizontal\_projection & Conv2d & (1, 32, 52, 72) & 1024 & 3833856 & 7667712 \\
+encoder.stage1.blocks.0.cross\_interaction.vertical\_projection & Conv2d & (1, 32, 52, 72) & 1024 & 3833856 & 7667712 \\
+encoder.stage1.blocks.0.adaptive\_weighting.weight\_network.0 & Conv2d & (1, 8, 1, 1) & 264 & 256 & 512 \\
+encoder.stage1.blocks.0.adaptive\_weighting.weight\_network.2 & Conv2d & (1, 96, 1, 1) & 864 & 768 & 1536 \\
+encoder.stage1.blocks.0.feature\_projection.conv & Conv2d & (1, 32, 52, 72) & 2048 & 7667712 & 15335424 \\
+encoder.stage2.downsample.conv & Conv2d & (1, 64, 26, 36) & 18432 & 17252352 & 34504704 \\
+encoder.stage2.blocks.0.directional\_extraction.horizontal.conv & Conv2d & (1, 64, 26, 36) & 448 & 419328 & 838656 \\
+encoder.stage2.blocks.0.directional\_extraction.vertical.conv & Conv2d & (1, 64, 26, 36) & 448 & 419328 & 838656 \\
+encoder.stage2.blocks.0.directional\_extraction.local.conv & Conv2d & (1, 64, 26, 36) & 576 & 539136 & 1078272 \\
+encoder.stage2.blocks.0.cross\_interaction.horizontal\_projection & Conv2d & (1, 64, 26, 36) & 4096 & 3833856 & 7667712 \\
+encoder.stage2.blocks.0.cross\_interaction.vertical\_projection & Conv2d & (1, 64, 26, 36) & 4096 & 3833856 & 7667712 \\
+encoder.stage2.blocks.0.adaptive\_weighting.weight\_network.0 & Conv2d & (1, 16, 1, 1) & 1040 & 1024 & 2048 \\
+encoder.stage2.blocks.0.adaptive\_weighting.weight\_network.2 & Conv2d & (1, 192, 1, 1) & 3264 & 3072 & 6144 \\
+encoder.stage2.blocks.0.feature\_projection.conv & Conv2d & (1, 64, 26, 36) & 8192 & 7667712 & 15335424 \\
+encoder.stage3.downsample.conv & Conv2d & (1, 96, 13, 18) & 55296 & 12939264 & 25878528 \\
+encoder.stage3.blocks.0.directional\_extraction.horizontal.conv & Conv2d & (1, 96, 13, 18) & 672 & 157248 & 314496 \\
+encoder.stage3.blocks.0.directional\_extraction.vertical.conv & Conv2d & (1, 96, 13, 18) & 672 & 157248 & 314496 \\
+encoder.stage3.blocks.0.directional\_extraction.local.conv & Conv2d & (1, 96, 13, 18) & 864 & 202176 & 404352 \\
+encoder.stage3.blocks.0.cross\_interaction.horizontal\_projection & Conv2d & (1, 96, 13, 18) & 9216 & 2156544 & 4313088 \\
+encoder.stage3.blocks.0.cross\_interaction.vertical\_projection & Conv2d & (1, 96, 13, 18) & 9216 & 2156544 & 4313088 \\
+encoder.stage3.blocks.0.adaptive\_weighting.weight\_network.0 & Conv2d & (1, 24, 1, 1) & 2328 & 2304 & 4608 \\
+encoder.stage3.blocks.0.adaptive\_weighting.weight\_network.2 & Conv2d & (1, 288, 1, 1) & 7200 & 6912 & 13824 \\
+encoder.stage3.blocks.0.feature\_projection.conv & Conv2d & (1, 96, 13, 18) & 18432 & 4313088 & 8626176 \\
+encoder.embedding\_projection.0 & Linear & (1, 128) & 49280 & 49152 & 98304 \\
+classifier.1 & Linear & (1, 6) & 774 & 768 & 1536 \\
+\bottomrule
+\end{tabular}

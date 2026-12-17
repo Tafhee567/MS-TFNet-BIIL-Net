@@ -1,0 +1,49 @@
+{
+    "repository": "panitsasi/FedJam",
+    "repository_url": "https://huggingface.co/datasets/panitsasi/FedJam",
+    "local_path": "/kaggle/input/datasets/tafhee01/fedjam-dataset-from-hugging-face/fedjam_dataset",
+    "source_format": "local_original_saved_dataset",
+    "official_hf_revision": null,
+    "local_inventory_identifier": "local-inventory-sha256:8941fa645759b79076bc77e3b2a972d8f5b3658f846cdb48bc32d5c5cb631826",
+    "total_files": 23,
+    "total_bytes": 8330400509,
+    "original_splits": {
+        "train": 28800,
+        "test": 7200
+    },
+    "total_observations": 36000,
+    "image_column": "image",
+    "kpi_column": "timeseries",
+    "label_column": "label",
+    "original_rf_shape": [
+        796,
+        796,
+        3
+    ],
+    "planned_rf_input_shape": [
+        3,
+        208,
+        288
+    ],
+    "kpi_length": 256,
+    "kpi_dimension": 5,
+    "number_of_classes": 4,
+    "class_names": [
+        "benign",
+        "pulse",
+        "single_tone",
+        "wideband"
+    ],
+    "label_mapping": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3
+    },
+    "internet_required": false,
+    "original_partition_membership_preserved": true,
+    "original_fedjam_model_used": false,
+    "federated_learning_used": false,
+    "training_mechanism": "centralized",
+    "research_framework": "BIIL-Net"
+}

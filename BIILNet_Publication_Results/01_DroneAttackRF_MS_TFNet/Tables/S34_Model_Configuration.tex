@@ -1,0 +1,90 @@
+\begin{tabular}{ll}
+\toprule
+Property & Value \\
+\midrule
+model\_name & MS-TFNet \\
+model\_version & V1 \\
+full\_name & Multi-Scale Time-Frequency Network \\
+dataset & DroneAttackRF \\
+selected\_subset & DS64frame \\
+partition\_fingerprint & 4703ef5d0f052a2a59feddd92c1b565c31ce39397d3ea24debba9798702076dc \\
+seed & 42 \\
+input\_shape & [3, 208, 288] \\
+number\_of\_classes & 6 \\
+model\_kwargs.in\_channels & 3 \\
+model\_kwargs.stem\_channels & 24 \\
+model\_kwargs.stage\_channels & [32, 64, 96] \\
+model\_kwargs.stage\_depths & [1, 1, 1] \\
+model\_kwargs.embedding\_dim & 128 \\
+model\_kwargs.num\_classes & 6 \\
+model\_kwargs.directional\_kernel & 7 \\
+model\_kwargs.local\_kernel & 3 \\
+model\_kwargs.reduction & 4 \\
+model\_kwargs.dropout & 0.2000 \\
+model\_kwargs.pooling\_eps & 0.0000 \\
+class\_mapping.0 & Jamming Attack \\
+class\_mapping.1 & No Drone Signal \\
+class\_mapping.2 & Malicious Drone Only \\
+class\_mapping.3 & Normal Communication \\
+class\_mapping.4 & Deauthentication Attack \\
+class\_mapping.5 & Physical Attack \\
+architecture.stem\_channels & 24 \\
+architecture.stage\_channels & [32, 64, 96] \\
+architecture.stage\_depths & [1, 1, 1] \\
+architecture.directional\_kernels & [[1, 7], [7, 1]] \\
+architecture.local\_kernel & [3, 3] \\
+architecture.depthwise\_directional\_convolutions & True \\
+architecture.cross\_direction\_interaction & True \\
+architecture.interaction\_gate & continuous\_sigmoid \\
+architecture.adaptive\_branch\_weighting & channelwise\_softmax \\
+architecture.residual\_refinement & True \\
+architecture.hierarchical\_statistical\_aggregation & True \\
+architecture.statistical\_pooling & ["mean", "standard\_deviation"] \\
+architecture.aggregated\_feature\_dimension & 384 \\
+architecture.embedding\_dimension & 128 \\
+architecture.activation & SiLU \\
+architecture.convolutional\_normalization & BatchNorm2d \\
+architecture.embedding\_normalization & LayerNorm \\
+architecture.classifier\_dropout & 0.2000 \\
+architecture.pooling\_epsilon & 0.0000 \\
+complexity.total\_parameters & 210670 \\
+complexity.trainable\_parameters & 210670 \\
+complexity.encoder\_parameters & 209896 \\
+complexity.classifier\_parameters & 774 \\
+complexity.fp32\_parameter\_size\_mib & 0.8036 \\
+complexity.fp32\_parameters\_and\_buffers\_mib & 0.8128 \\
+complexity.conv\_linear\_MACs\_per\_image & 109785920 \\
+complexity.approx\_conv\_linear\_FLOPs\_per\_image & 219571840 \\
+complexity.full\_model\_FLOPs\_measured & False \\
+classification.training\_output & raw\_logits \\
+classification.initial\_loss & CrossEntropyLoss \\
+classification.inference\_rule & argmax \\
+classification.probability\_function & softmax \\
+classification.manual\_detection\_threshold & False \\
+classification.hard\_attention\_threshold & False \\
+classification.confidence\_threshold & False \\
+classification.unknown\_attack\_rejection & False \\
+classification.classification\_scope & closed\_set\_six\_class \\
+verification.forward\_pass & True \\
+verification.backward\_pass & True \\
+verification.missing\_gradient\_tensors & 0 \\
+verification.nonfinite\_gradient\_tensors & 0 \\
+verification.zero\_gradient\_tensors & 0 \\
+verification.independent\_encoder & True \\
+verification.batch\_test\_size & 64 \\
+verification.batch\_test\_passed & True \\
+verification.batch\_test\_peak\_allocated\_mib & 1436.0654 \\
+verification.batch\_test\_peak\_reserved\_mib & 2612.0000 \\
+verification.batch\_test\_error & -- \\
+verification.architecture\_approved & True \\
+research\_constraints.pretrained\_external\_backbone & False \\
+research\_constraints.baseline\_reproduction & False \\
+research\_constraints.model\_trained & False \\
+research\_constraints.optimizer\_step\_performed & False \\
+research\_constraints.validation\_used\_for\_optimization & False \\
+research\_constraints.test\_used\_for\_optimization & False \\
+research\_constraints.recording\_independence\_verified & False \\
+research\_constraints.physical\_axis\_conventions\_verified & False \\
+research\_constraints.architectural\_novelty\_established & False \\
+\bottomrule
+\end{tabular}

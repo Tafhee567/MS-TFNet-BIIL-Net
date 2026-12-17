@@ -1,0 +1,22 @@
+\begin{tabular}{ll}
+\toprule
+Topic & Limitation \\
+\midrule
+Random seeds & Principal model comparisons use seed 42. Multi-seed reproducibility was deferred. \\
+Recording independence & Recording-level independence could not be verified because required recording metadata was unavailable. \\
+Original optimization exposure & Original experiments have different optimizer updates and sample exposures. \\
+Ablation checkpoint recovery & Seven newly trained Cell 24 checkpoints were not available in the mounted backup. Their numerical results were reconstructed from original logs. \\
+Ablation precision & Recovered Cell 24 displayed metrics have four decimal places unless original CSV files are available. \\
+Ablation dependency & Disabling both directional predictors also removes operational prediction-based imputation. \\
+Inference-time imputation & A05 disables imputation using the original full-model weights, unlike the training-based architectural ablations. \\
+Incomplete reference training & Some original references use interrupted validation-selected checkpoints. \\
+Controlled comparison & Cell 26 matches successful optimizer updates and labelled exposure, not total computational expenditure. \\
+Controlled comparison outcome & BIIL-Net improves RF-missing classification but does not outperform capacity-matched concatenation under complete or KPI-missing conditions. \\
+Computational complexity & FLOPs are estimates based on convolutional and linear operations, not exact whole-network FLOPs. \\
+Inference benchmark & The earlier partial Cell 25 benchmarks were reused under the same-session hardware assumption. \\
+Research scope & The 1\% and 5\% extreme-scarcity investigations are outside the final publication scope. \\
+Missing supervision results & No completed 25\% test result is available. RF-only scratch limited-label was not evaluated. \\
+Causal interpretation & Cross-modal association and feature prediction do not establish a causal interference-impact relationship. \\
+Probability-dependent metrics & ROC and precision-recall curves are produced only where original probability scores are available. \\
+\bottomrule
+\end{tabular}

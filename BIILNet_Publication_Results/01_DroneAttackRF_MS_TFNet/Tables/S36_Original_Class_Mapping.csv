@@ -1,0 +1,19 @@
+frame_subset,original_label,class_id,class_name
+DS125frame,Jam,0,Jamming Attack
+DS125frame,Noisy,1,No Drone Signal
+DS125frame,Piranha,2,Malicious Drone Only
+DS125frame,Tello,3,Normal Communication
+DS125frame,TelloDeauth,4,Deauthentication Attack
+DS125frame,TelloPiranha,5,Physical Attack
+DS500frame,Jam,0,Jamming Attack
+DS500frame,Noisy,1,No Drone Signal
+DS500frame,Piranha,2,Malicious Drone Only
+DS500frame,Tello,3,Normal Communication
+DS500frame,TelloDeauth,4,Deauthentication Attack
+DS500frame,TelloPiranha,5,Physical Attack
+DS64frame,Jamming,0,Jamming Attack
+DS64frame,NoDroneSignal,1,No Drone Signal
+DS64frame,MaliciousDroneOnly,2,Malicious Drone Only
+DS64frame,Normal,3,Normal Communication
+DS64frame,Deauth,4,Deauthentication Attack
+DS64frame,Physical,5,Physical Attack

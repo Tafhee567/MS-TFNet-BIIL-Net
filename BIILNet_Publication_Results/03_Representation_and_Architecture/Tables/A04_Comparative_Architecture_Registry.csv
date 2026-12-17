@@ -1,0 +1,24 @@
+Variant,Family,Parameters,Trainable parameters,RF initialization,RF-to-KPI predictor,KPI-to-RF predictor,Output shape,Status
+BIIL_Full,biil,572975,572975,pretrained,True,True,"(2, 4)",PASS
+RF_Only_Pretrained,rf_only,268844,268844,pretrained,False,False,"(2, 4)",PASS
+RF_Only_Scratch,rf_only,268844,268844,random,False,False,"(2, 4)",PASS
+KPI_Only,kpi_only,104581,104581,Not applicable,False,False,"(2, 4)",PASS
+Conventional_Concat,concat,347885,347885,pretrained,False,False,"(2, 4)",PASS
+BIIL_Scratch,biil,572975,572975,random,True,True,"(2, 4)",PASS
+BIIL_Supervised_Only,biil,572975,572975,pretrained,True,True,"(2, 4)",PASS
+BIIL_No_Prediction_Loss,biil,572975,572975,pretrained,True,True,"(2, 4)",PASS
+BIIL_No_Cross_Prediction,biil,539311,539311,pretrained,False,False,"(2, 4)",PASS
+BIIL_RF_to_KPI_Only,biil,556143,556143,pretrained,True,False,"(2, 4)",PASS
+BIIL_KPI_to_RF_Only,biil,556143,556143,pretrained,False,True,"(2, 4)",PASS
+BIIL_No_Shared_Private,biil,613295,613295,pretrained,True,True,"(2, 4)",PASS
+BIIL_Uniform_Fusion,biil,547949,547949,pretrained,True,True,"(2, 4)",PASS
+BIIL_No_Discrepancy,biil,548399,548399,pretrained,True,True,"(2, 4)",PASS
+BIIL_No_Imputation,biil,572975,572975,pretrained,True,True,"(2, 4)",PASS
+BIIL_No_Reconstruction,biil,572975,572975,pretrained,True,True,"(2, 4)",PASS
+BIIL_No_Separation,biil,572975,572975,pretrained,True,True,"(2, 4)",PASS
+BIIL_No_Anti_Collapse,biil,572975,572975,pretrained,True,True,"(2, 4)",PASS
+BIIL_Random_Pairing,biil,572975,572975,pretrained,True,True,"(2, 4)",PASS
+BIIL_Labelled_Paired,biil,572975,572975,pretrained,True,True,"(2, 4)",PASS
+BIIL_Within_Class_Shuffled,biil,572975,572975,pretrained,True,True,"(2, 4)",PASS
+BIIL_KPI_Clipped,biil,572975,572975,pretrained,True,True,"(2, 4)",PASS
+BIIL_KPI_Prefix_Resampled,biil,572975,572975,pretrained,True,True,"(2, 4)",PASS

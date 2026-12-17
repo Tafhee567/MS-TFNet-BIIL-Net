@@ -1,0 +1,10 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Scenario & Observed RF & Observed KPI & Paired observations & Imputed RF representations & Imputed KPI representations & Mean RF weight & Mean KPI weight & Prediction loss & Finite output \\
+\midrule
+Both modalities observed & 8 & 8 & 8 & 0 & 0 & 0.5428 & 0.4572 & 0.2499 & True \\
+RF only & 8 & 0 & 0 & 0 & 8 & 1.0000 & 0.0000 & 0.0000 & True \\
+KPI only & 0 & 8 & 0 & 8 & 0 & 0.0000 & 1.0000 & -0.0000 & True \\
+Mixed availability & 7 & 7 & 6 & 1 & 1 & 0.5304 & 0.4696 & 0.2476 & True \\
+\bottomrule
+\end{tabular}

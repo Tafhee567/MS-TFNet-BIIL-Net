@@ -1,0 +1,67 @@
+Property,Value
+dataset,DroneAttackRF
+selected_subset,DS64frame
+framework,PyTorch
+seed,42
+partition_fingerprint,4703ef5d0f052a2a59feddd92c1b565c31ce39397d3ea24debba9798702076dc
+number_of_classes,6
+image_height,208
+image_width,288
+image_channels,3
+tensor_shape,"[3, 208, 288]"
+original_dominant_resolution,"[580, 418]"
+relative_aspect_ratio_error_pct,0.21220159151193255
+spatial_pixel_reduction_pct,75.29120607160534
+channel_conversion,RGBA_to_RGB
+resize_interpolation,bilinear
+antialias,True
+pixel_scaling,"[0.0, 1.0]"
+candidate_class_weights,"[0.6992887854576111, 1.3607100248336792, 1.5167672634124756, 1.5046573877334595, 0.6204389333724976, 1.1118485927581787]"
+class_weights_applied,False
+class_resampling_applied,False
+partition_overlap_verified,True
+training_normalization_verified,True
+training_tensor_validation_passed,True
+validation_pixels_used_for_fitting,False
+test_pixels_used_for_fitting,False
+recording_independence_verified,False
+original_dataset_modified,False
+dataset_partition_modified,False
+model_trained,False
+partition_counts.train,4523
+partition_counts.validation,970
+partition_counts.test,969
+class_mapping.0,Jamming Attack
+class_mapping.1,No Drone Signal
+class_mapping.2,Malicious Drone Only
+class_mapping.3,Normal Communication
+class_mapping.4,Deauthentication Attack
+class_mapping.5,Physical Attack
+normalization.method,channelwise_z_score
+normalization.statistics_source,train_only
+normalization.mean,"[0.13068052467571087, 0.2830376842298633, 0.8462383574836425]"
+normalization.std,"[0.2945441594850093, 0.36577056735801844, 0.29232512264685584]"
+normalization.fitted_images,4523
+normalization.pixels_per_channel,270945792
+augmentation.enabled,False
+augmentation.horizontal_flip,False
+augmentation.vertical_flip,False
+augmentation.rotation,False
+augmentation.random_crop,False
+augmentation.color_jitter,False
+augmentation.mixup,False
+augmentation.cutmix,False
+data_loader.batch_size,64
+data_loader.num_workers,0
+data_loader.pin_memory,True
+data_loader.train_shuffle,True
+data_loader.validation_shuffle,False
+data_loader.test_shuffle,False
+data_loader.drop_last,False
+data_loader.persistent_workers,False
+training_class_counts.0,1078
+training_class_counts.1,554
+training_class_counts.2,497
+training_class_counts.3,501
+training_class_counts.4,1215
+training_class_counts.5,678

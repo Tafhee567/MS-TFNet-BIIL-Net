@@ -1,0 +1,3 @@
+Model,Parameters,Successful Optimizer Updates,Labelled Exposures,Unlabelled Exposures,Best Validation Step,Best Validation Macro-F1,Retried Updates,Training Time (minutes),Training Completed,Protocol Signature
+Capacity_Matched_Concat,573116,3000,96000,0,2700,99.59061501143968,4,3.774168345166709,True,c37c91ff2c69d8e563e7163c86e02c9c819bfd6ffeb13947869a7bcc1a9f214d
+BIIL_Full,572975,3000,96000,96000,2100,99.15672450838444,5,7.544458297016687,True,c37c91ff2c69d8e563e7163c86e02c9c819bfd6ffeb13947869a7bcc1a9f214d

@@ -1,0 +1,7 @@
+True Class,Jamming Attack,No Drone Signal,Malicious Drone Only,Normal Communication,Deauthentication Attack,Physical Attack
+Jamming Attack,197,0,0,0,0,0
+No Drone Signal,0,91,0,0,0,0
+Malicious Drone Only,0,4,83,0,0,0
+Normal Communication,0,2,0,66,0,0
+Deauthentication Attack,0,0,0,0,202,0
+Physical Attack,0,0,2,2,0,95

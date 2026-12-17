@@ -1,0 +1,13 @@
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+Model & Input Mode & Total Parameters & Trainable Parameters & Parameter Storage (MiB) & Model Tensor Storage (MiB) & Checkpoint Size (MiB) & Forward Active Parameters & MACs & Estimated FLOPs & MACs (M) & FLOPs (M) \\
+\midrule
+KPI\_Only & kpi & 104581 & 104581 & 0.3989 & 0.4024 & 0.4489 & 104581 & 6387200 & 12774400 & 6.3872 & 12.7744 \\
+RF\_Only\_Scratch & rf & 268844 & 268844 & 1.0256 & 1.0347 & 1.0863 & 268844 & 109842752 & 219685504 & 109.8428 & 219.6855 \\
+RF\_Only\_Pretrained & rf & 268844 & 268844 & 1.0256 & 1.0347 & 1.0863 & 268844 & 109842752 & 219685504 & 109.8428 & 219.6855 \\
+Conventional\_Concat & complete & 347885 & 347885 & 1.3271 & 1.3396 & 1.4305 & 347885 & 116205376 & 232410752 & 116.2054 & 232.4108 \\
+Capacity\_Matched\_Concat & complete & 573116 & 573116 & 2.1863 & 2.1988 & 2.2897 & 573116 & 116428870 & 232857740 & 116.4289 & 232.8577 \\
+BIIL\_Scratch & complete & 572975 & 572975 & 2.1857 & 2.1983 & 2.3038 & 572975 & 116427328 & 232854656 & 116.4273 & 232.8547 \\
+BIIL\_Full & complete & 572975 & 572975 & 2.1857 & 2.1983 & 2.3038 & 572975 & 116427328 & 232854656 & 116.4273 & 232.8547 \\
+\bottomrule
+\end{tabular}

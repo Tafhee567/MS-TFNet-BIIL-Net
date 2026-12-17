@@ -1,0 +1,22 @@
+{
+    "rf_embedding_dim": 128,
+    "kpi_embedding_dim": 128,
+    "shared_dim": 64,
+    "private_dim": 64,
+    "predictor_hidden_dim": 128,
+    "fusion_dim": 128,
+    "classifier_hidden_dim": 64,
+    "num_classes": 4,
+    "dropout": 0.1,
+    "rf_initialization": "pretrained",
+    "rf_trainable": true,
+    "kpi_trainable": true,
+    "shared_private": true,
+    "rf_to_kpi": true,
+    "kpi_to_rf": true,
+    "adaptive_fusion": true,
+    "use_discrepancy": true,
+    "use_imputation": true,
+    "kpi_clip": null,
+    "kpi_temporal_policy": "preserve"
+}

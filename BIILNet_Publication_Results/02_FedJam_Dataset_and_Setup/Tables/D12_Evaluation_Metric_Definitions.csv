@@ -1,0 +1,11 @@
+Metric,Definition
+Accuracy,Correct predictions divided by total observations
+Macro Precision,Unweighted mean of class-specific precision
+Macro Recall,Unweighted mean of class-specific recall
+Macro-F1,Unweighted mean of class-specific F1
+ROC-AUC,One-versus-rest area under the ROC curve
+Average Precision,Precision-recall summary from ranked probability scores
+Robustness AUC,Area under performance versus missingness curve
+MACs,Counted convolutional and linear multiply-accumulate operations
+Estimated FLOPs,Two floating-point operations per counted MAC
+Inference Latency,Measured model-forward execution time per batch

@@ -1,0 +1,4 @@
+Domain,Filename,Expected Location,Required
+FedJam,rf_tsne.png,Cell15,False
+FedJam,ablation_table_data_limited.csv,Cell24,False
+FedJam,ablation_table_label_limited.csv,Cell24,False

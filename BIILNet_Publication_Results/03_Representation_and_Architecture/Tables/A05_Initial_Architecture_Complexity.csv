@@ -1,0 +1,11 @@
+Component,MACs,MMACs
+adaptive_fusion,107520,0.10752
+classifier,8448,0.008448
+kpi_encoder,6329600,6.3296
+kpi_projection,49152,0.049152
+kpi_reconstruction,32768,0.032768
+kpi_to_rf,16384,0.016384
+rf_encoder,109785152,109.785152
+rf_projection,49152,0.049152
+rf_reconstruction,32768,0.032768
+rf_to_kpi,16384,0.016384

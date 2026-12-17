@@ -1,0 +1,14 @@
+\begin{tabular}{lllll}
+\toprule
+layer & expected\_shape & actual\_shape & shape\_status & finite\_values \\
+\midrule
+input & (2, 3, 208, 288) & (2, 3, 208, 288) & PASS & PASS \\
+stem\_features & (2, 24, 104, 144) & (2, 24, 104, 144) & PASS & PASS \\
+stage1\_features & (2, 32, 52, 72) & (2, 32, 52, 72) & PASS & PASS \\
+stage2\_features & (2, 64, 26, 36) & (2, 64, 26, 36) & PASS & PASS \\
+stage3\_features & (2, 96, 13, 18) & (2, 96, 13, 18) & PASS & PASS \\
+aggregated\_features & (2, 384) & (2, 384) & PASS & PASS \\
+embedding & (2, 128) & (2, 128) & PASS & PASS \\
+logits & (2, 6) & (2, 6) & PASS & PASS \\
+\bottomrule
+\end{tabular}

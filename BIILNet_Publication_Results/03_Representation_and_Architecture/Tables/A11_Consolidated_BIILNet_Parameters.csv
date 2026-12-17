@@ -1,0 +1,8 @@
+Component,Parameters,Percentage
+RF encoder,209896,36.63266285614556
+KPI temporal encoder,45633,7.964221824686941
+Shared-private projections,100096,17.46952310310223
+Bidirectional predictors,33664,5.8752999694576555
+Reconstruction modules,66560,11.616562677254679
+Adaptive fusion,108482,18.933112264933026
+Classification head,8644,1.5086173044199136

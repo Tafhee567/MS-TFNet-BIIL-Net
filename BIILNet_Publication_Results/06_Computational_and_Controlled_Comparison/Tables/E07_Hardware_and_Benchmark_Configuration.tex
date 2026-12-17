@@ -1,0 +1,36 @@
+\begin{tabular}{ll}
+\toprule
+Property & Value \\
+\midrule
+device & cuda:0 \\
+gpu\_name & Tesla T4 \\
+pytorch\_version & 2.11.0+cu130 \\
+cuda\_version & 13.0 \\
+cudnn\_version & 92700 \\
+precision & float32 \\
+tf32\_enabled & False \\
+cudnn\_benchmark & False \\
+cudnn\_deterministic & True \\
+batch\_sizes & [1, 32, 64] \\
+warmup\_iterations & 30 \\
+timed\_iterations\_per\_configuration & 100 \\
+rf\_input\_shape & [3, 208, 288] \\
+kpi\_input\_shape & [256, 5] \\
+synthetic\_inputs & True \\
+host\_to\_device\_transfer\_included & False \\
+data\_preprocessing\_included & False \\
+flops\_definition & Two operations per Conv1d, Conv2d and Linear MAC \\
+flops\_excluded\_operations & ["Normalization", "Activation", "Pooling", "Softmax", "Elementwise operations", "Uncounted functional matrix operations"] \\
+platform & Linux-6.18.55+-x86\_64-with-glibc2.39 \\
+gpu\_total\_memory\_mib & 14911.6875 \\
+gpu\_compute\_capability & [7, 5] \\
+legacy\_results\_reused\_without\_metadata & True \\
+checkpoint\_hashes.KPI\_Only & 323bdcbce87413f04efbf29b3128bd22a45beb8488c248beb34b77b4df68de90 \\
+checkpoint\_hashes.RF\_Only\_Scratch & eef2a5ed722b4eeb206c9372ef1d0b179a822a9c5800fc9be370d9ce95f42817 \\
+checkpoint\_hashes.RF\_Only\_Pretrained & c4f73c770d3c694560c7553202447865255d9ae8a8fc4508a0ee3d2c866ec52a \\
+checkpoint\_hashes.Conventional\_Concat & f6ab494718d005c835d20fbfe6e81ae33dc4478da981f425a1fea34278694950 \\
+checkpoint\_hashes.Capacity\_Matched\_Concat & 8c67b6997c7252c3c37a566588d08826d5a6ae1d7fb3fd68dd43657f09a005a0 \\
+checkpoint\_hashes.BIIL\_Scratch & 48bc68fa41d6cb3e69e39b592a5726dc22dae0094e1c05d3985ee100f85660bc \\
+checkpoint\_hashes.BIIL\_Full & 128d443df60d19fdde6a5da183269ee1d94439120e7315815105394837ef8b1f \\
+\bottomrule
+\end{tabular}

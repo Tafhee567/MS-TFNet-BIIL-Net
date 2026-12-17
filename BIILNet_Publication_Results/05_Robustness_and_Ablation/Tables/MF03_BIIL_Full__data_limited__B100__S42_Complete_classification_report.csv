@@ -1,0 +1,8 @@
+Class,precision,recall,f1-score,support
+Benign,1.0,1.0,1.0,1800.0
+Pulse,1.0,1.0,1.0,1800.0
+Single Tone,1.0,1.0,1.0,1800.0
+Wideband,1.0,1.0,1.0,1800.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,7200.0
+weighted avg,1.0,1.0,1.0,7200.0

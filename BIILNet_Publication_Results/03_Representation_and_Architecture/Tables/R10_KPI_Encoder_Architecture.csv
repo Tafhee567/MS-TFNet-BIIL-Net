@@ -1,0 +1,9 @@
+Component,Output shape
+Input sequence,"(16, 256, 5)"
+Input projection,"(16, 48, 256)"
+Temporal block 1,"(16, 48, 256)"
+Temporal block 2,"(16, 48, 256)"
+Temporal block 3,"(16, 48, 256)"
+Temporal block 4,"(16, 48, 256)"
+Temporal aggregation,"(16, 154)"
+Embedding projection,"(16, 128)"

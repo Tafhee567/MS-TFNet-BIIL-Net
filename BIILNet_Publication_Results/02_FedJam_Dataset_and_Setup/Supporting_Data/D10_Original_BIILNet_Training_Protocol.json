@@ -1,0 +1,298 @@
+{
+  "signature": "32a3a097413a12b15f56817785f7952d26fe7d2ee6211cfc95e5312e003f39b6",
+  "protocol": {
+    "training": {
+      "implementation_version": "BIIL_Cell19_v2",
+      "batch_size": 64,
+      "labelled_batch_size": 32,
+      "unlabelled_batch_size": 32,
+      "validation_batch_size": 64,
+      "max_epochs": 200,
+      "early_stopping_patience": 15,
+      "minimum_improvement": 1e-06,
+      "rf_learning_rate": 0.0001,
+      "new_learning_rate": 0.001,
+      "minimum_learning_rate": 1e-06,
+      "weight_decay": 0.0001,
+      "gradient_clip_norm": 5.0,
+      "optimizer": "AdamW",
+      "scheduler": "CosineAnnealingLR",
+      "use_amp": true,
+      "amp_dtype": "float16",
+      "num_workers": 0,
+      "pin_memory": true,
+      "selection_metric": "validation_macro_f1",
+      "selection_tiebreaker": "validation_cross_entropy",
+      "modality_dropout_probability": 0.2,
+      "maximum_consecutive_nonfinite_steps": 10,
+      "ablation_budgets": [
+        10,
+        100
+      ],
+      "pairing_control_budgets": [
+        10,
+        100
+      ],
+      "robustness_budgets": [
+        10,
+        100
+      ],
+      "experimental_seeds": [
+        42,
+        123,
+        2026
+      ],
+      "data_budgets": [
+        1,
+        5,
+        10,
+        25,
+        50,
+        100
+      ],
+      "rf_encoder_frozen": false,
+      "kpi_encoder_frozen": false,
+      "test_evaluation": false,
+      "matched_rf_learning_rate": true,
+      "partition_fingerprint": "0b2c2823374d0d6a73ba5cb925fa981adb78b90947fca5b14b073a67bd68d458",
+      "prepared_content_fingerprint": "421df749089a9231f313a6a3a4636b8ae9cf8060f3fbf763e0921edd608f30ee"
+    },
+    "model": {
+      "rf_embedding_dim": 128,
+      "kpi_embedding_dim": 128,
+      "shared_dim": 64,
+      "private_dim": 64,
+      "predictor_hidden_dim": 128,
+      "fusion_dim": 128,
+      "classifier_hidden_dim": 64,
+      "num_classes": 4,
+      "dropout": 0.1,
+      "rf_initialization": "pretrained",
+      "rf_trainable": true,
+      "kpi_trainable": true,
+      "shared_private": true,
+      "rf_to_kpi": true,
+      "kpi_to_rf": true,
+      "adaptive_fusion": true,
+      "use_discrepancy": true,
+      "use_imputation": true,
+      "kpi_clip": null,
+      "kpi_temporal_policy": "preserve"
+    },
+    "loss": {
+      "classification_weight": 1.0,
+      "prediction_weight": 0.2,
+      "reconstruction_weight": 0.1,
+      "separation_weight": 0.05,
+      "variance_weight": 0.1,
+      "covariance_weight": 0.01,
+      "variance_target": 0.5,
+      "variance_eps": 0.0001,
+      "ignore_index": -100,
+      "prediction_pairing": "paired",
+      "prediction_labelled_only": false
+    },
+    "variants": {
+      "BIIL_Full": {
+        "family": "biil",
+        "model": {},
+        "loss": {}
+      },
+      "RF_Only_Pretrained": {
+        "family": "rf_only",
+        "model": {},
+        "loss": {}
+      },
+      "RF_Only_Scratch": {
+        "family": "rf_only",
+        "model": {
+          "rf_initialization": "random"
+        },
+        "loss": {}
+      },
+      "KPI_Only": {
+        "family": "kpi_only",
+        "model": {},
+        "loss": {}
+      },
+      "Conventional_Concat": {
+        "family": "concat",
+        "model": {},
+        "loss": {}
+      },
+      "BIIL_Scratch": {
+        "family": "biil",
+        "model": {
+          "rf_initialization": "random"
+        },
+        "loss": {}
+      },
+      "BIIL_Supervised_Only": {
+        "family": "biil",
+        "model": {},
+        "loss": {
+          "prediction_weight": 0.0,
+          "reconstruction_weight": 0.0,
+          "separation_weight": 0.0,
+          "variance_weight": 0.0,
+          "covariance_weight": 0.0
+        }
+      },
+      "BIIL_No_Prediction_Loss": {
+        "family": "biil",
+        "model": {},
+        "loss": {
+          "prediction_weight": 0.0
+        }
+      },
+      "BIIL_No_Cross_Prediction": {
+        "family": "biil",
+        "model": {
+          "rf_to_kpi": false,
+          "kpi_to_rf": false
+        },
+        "loss": {
+          "prediction_weight": 0.0
+        }
+      },
+      "BIIL_RF_to_KPI_Only": {
+        "family": "biil",
+        "model": {
+          "rf_to_kpi": true,
+          "kpi_to_rf": false
+        },
+        "loss": {}
+      },
+      "BIIL_KPI_to_RF_Only": {
+        "family": "biil",
+        "model": {
+          "rf_to_kpi": false,
+          "kpi_to_rf": true
+        },
+        "loss": {}
+      },
+      "BIIL_No_Shared_Private": {
+        "family": "biil",
+        "model": {
+          "shared_private": false
+        },
+        "loss": {
+          "separation_weight": 0.0
+        }
+      },
+      "BIIL_Uniform_Fusion": {
+        "family": "biil",
+        "model": {
+          "adaptive_fusion": false
+        },
+        "loss": {}
+      },
+      "BIIL_No_Discrepancy": {
+        "family": "biil",
+        "model": {
+          "use_discrepancy": false
+        },
+        "loss": {}
+      },
+      "BIIL_No_Imputation": {
+        "family": "biil",
+        "model": {
+          "use_imputation": false
+        },
+        "loss": {}
+      },
+      "BIIL_No_Reconstruction": {
+        "family": "biil",
+        "model": {},
+        "loss": {
+          "reconstruction_weight": 0.0
+        }
+      },
+      "BIIL_No_Separation": {
+        "family": "biil",
+        "model": {},
+        "loss": {
+          "separation_weight": 0.0
+        }
+      },
+      "BIIL_No_Anti_Collapse": {
+        "family": "biil",
+        "model": {},
+        "loss": {
+          "variance_weight": 0.0,
+          "covariance_weight": 0.0
+        }
+      },
+      "BIIL_Random_Pairing": {
+        "family": "biil",
+        "model": {},
+        "loss": {
+          "prediction_pairing": "random_shuffle"
+        }
+      },
+      "BIIL_Labelled_Paired": {
+        "family": "biil",
+        "model": {},
+        "loss": {
+          "prediction_pairing": "paired",
+          "prediction_labelled_only": true
+        }
+      },
+      "BIIL_Within_Class_Shuffled": {
+        "family": "biil",
+        "model": {},
+        "loss": {
+          "prediction_pairing": "within_class_shuffle",
+          "prediction_labelled_only": true
+        }
+      },
+      "BIIL_KPI_Clipped": {
+        "family": "biil",
+        "model": {
+          "kpi_clip": 10.0
+        },
+        "loss": {}
+      },
+      "BIIL_KPI_Prefix_Resampled": {
+        "family": "biil",
+        "model": {
+          "kpi_temporal_policy": "resample_valid_prefix"
+        },
+        "loss": {}
+      }
+    },
+    "special_variants": {
+      "Capacity_Matched_Concat": {
+        "base_variant": "Conventional_Concat",
+        "modality_dropout": 0.0
+      },
+      "BIIL_Modality_Dropout": {
+        "base_variant": "BIIL_Full",
+        "modality_dropout": 0.2
+      },
+      "BIIL_No_Imputation_Dropout": {
+        "base_variant": "BIIL_No_Imputation",
+        "modality_dropout": 0.2
+      },
+      "Concat_Modality_Dropout": {
+        "base_variant": "Conventional_Concat",
+        "modality_dropout": 0.2
+      },
+      "Capacity_Concat_Modality_Dropout": {
+        "base_variant": "Capacity_Matched_Concat",
+        "modality_dropout": 0.2
+      }
+    },
+    "capacity_hidden_dim": 707,
+    "source_hashes": {
+      "rf_checkpoint": "cf48a427450186b006d4b21d8b44dc84345f208f34782a213eb3680f1fc2c7c5",
+      "kpi_checkpoint": "5c1bfae6cfa96d306868b38798a8d25fccc754e2a9c3a1567e68d0be257c5bda",
+      "biil_initialization": "26516eb2495a342446878d8d7e22bf2c760bcd7f56d7ec46be6b6917f4783ce9"
+    },
+    "paired_control": "matched_class_paired",
+    "label_limited_batch_policy": "balanced_mixed_batches_with_repeated_shorter_stream",
+    "supervised_baseline_policy": "same_labelled_batches_without_unlabelled_forward",
+    "common_100pct_endpoint": true,
+    "nonfinite_gradient_policy": "skip_optimizer_update_and_reduce_scaler"
+  }
+}

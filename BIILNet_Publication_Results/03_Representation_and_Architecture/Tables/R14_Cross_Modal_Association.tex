@@ -1,0 +1,14 @@
+\begin{tabular}{llrrrrrrrrrrrrrr}
+\toprule
+Partition & KPI family & Observations & RF dimensions & KPI dimensions & Linear CKA & Class-residual CKA & valid\_feature\_pairs & mean\_absolute\_correlation & median\_absolute\_correlation & maximum\_absolute\_correlation & correlation\_above\_0\_1\_pct & correlation\_above\_0\_3\_pct & correlation\_above\_0\_5\_pct & Residual mean absolute correlation & Residual maximum absolute correlation \\
+\midrule
+Training & statistical & 23754 & 128 & 80 & 0.0478 & 0.0313 & 9344 & 0.0623 & 0.0478 & 0.2764 & 21.4148 & 0.0000 & 0.0000 & 0.0506 & 0.2802 \\
+Validation & statistical & 4188 & 128 & 80 & 0.0463 & 0.0313 & 9344 & 0.0614 & 0.0478 & 0.2799 & 20.8583 & 0.0000 & 0.0000 & 0.0507 & 0.2936 \\
+Training & temporal & 23754 & 128 & 120 & 0.0447 & 0.0296 & 13824 & 0.0553 & 0.0396 & 0.2767 & 17.4479 & 0.0000 & 0.0000 & 0.0454 & 0.2368 \\
+Validation & temporal & 4188 & 128 & 120 & 0.0418 & 0.0278 & 13824 & 0.0533 & 0.0400 & 0.2881 & 16.0735 & 0.0000 & 0.0000 & 0.0440 & 0.2495 \\
+Training & spectral & 23754 & 128 & 60 & 0.0294 & 0.0183 & 7680 & 0.0416 & 0.0296 & 0.2224 & 9.5052 & 0.0000 & 0.0000 & 0.0333 & 0.1976 \\
+Validation & spectral & 4188 & 128 & 60 & 0.0272 & 0.0177 & 7680 & 0.0431 & 0.0318 & 0.2304 & 10.0911 & 0.0000 & 0.0000 & 0.0357 & 0.2078 \\
+Training & combined & 23754 & 128 & 260 & 0.0462 & 0.0304 & 30848 & 0.0540 & 0.0385 & 0.2767 & 16.6721 & 0.0000 & 0.0000 & 0.0440 & 0.2802 \\
+Validation & combined & 4188 & 128 & 260 & 0.0439 & 0.0295 & 30848 & 0.0532 & 0.0399 & 0.2881 & 16.0335 & 0.0000 & 0.0000 & 0.0440 & 0.2936 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,3 @@
+representation,width,height,channels,aspect_ratio,spatial_pixels
+Original dominant,580,418,4,1.38755980861244,242440
+Model input,288,208,3,1.3846153846153846,59904

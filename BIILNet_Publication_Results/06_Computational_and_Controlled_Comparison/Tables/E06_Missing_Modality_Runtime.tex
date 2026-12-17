@@ -1,0 +1,15 @@
+\begin{tabular}{lllrrrrrrrrr}
+\toprule
+Condition & Model & Input Mode & Batch Size & Mean Latency (ms) & Latency SD (ms) & Median Latency (ms) & P95 Latency (ms) & Latency per Sample (ms) & Throughput (samples/s) & Peak GPU Memory (MiB) & Incremental Forward Memory (MiB) \\
+\midrule
+Complete & BIIL\_Full & complete & 1 & 9.6819 & 0.6861 & 9.4463 & 11.0126 & 9.6819 & 103.2858 & 39.4258 & 7.5425 \\
+Complete & BIIL\_Full & complete & 32 & 18.1312 & 0.2973 & 18.0598 & 18.5520 & 0.5666 & 1764.9142 & 295.6895 & 242.4028 \\
+Complete & BIIL\_Full & complete & 64 & 30.9936 & 0.2346 & 30.9714 & 31.3642 & 0.4843 & 2064.9429 & 564.0605 & 488.5552 \\
+RF Missing & BIIL\_Full & kpi & 1 & 5.8295 & 0.4240 & 5.7063 & 6.5377 & 5.8295 & 171.5399 & 31.8623 & 0.6646 \\
+RF Missing & BIIL\_Full & kpi & 32 & 6.1585 & 0.5821 & 6.0305 & 6.9769 & 0.1925 & 5196.0680 & 40.5405 & 9.1914 \\
+RF Missing & BIIL\_Full & kpi & 64 & 6.2397 & 0.3116 & 6.1904 & 6.6470 & 0.0975 & 10256.9581 & 50.0190 & 18.5137 \\
+KPI Missing & BIIL\_Full & rf & 1 & 6.7238 & 0.2701 & 6.6512 & 7.2746 & 6.7238 & 148.7262 & 39.4209 & 7.5425 \\
+KPI Missing & BIIL\_Full & rf & 32 & 15.3961 & 0.2566 & 15.3670 & 15.7856 & 0.4811 & 2078.4532 & 295.5332 & 242.4028 \\
+KPI Missing & BIIL\_Full & rf & 64 & 28.1960 & 0.2006 & 28.1597 & 28.5077 & 0.4406 & 2269.8268 & 563.7480 & 488.5552 \\
+\bottomrule
+\end{tabular}

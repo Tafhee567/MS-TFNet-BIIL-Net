@@ -1,0 +1,8 @@
+Section,CSV Tables,PNG Figures,PDF Figures
+01_DroneAttackRF_MS_TFNet,49,28,9
+02_FedJam_Dataset_and_Setup,12,0,0
+03_Representation_and_Architecture,31,23,11
+04_Classification_and_Comparison,87,74,74
+05_Robustness_and_Ablation,115,97,97
+06_Computational_and_Controlled_Comparison,53,25,25
+07_Supplementary_and_Provenance,19,0,0

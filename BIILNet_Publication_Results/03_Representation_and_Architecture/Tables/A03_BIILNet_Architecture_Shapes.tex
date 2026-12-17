@@ -1,0 +1,22 @@
+\begin{tabular}{lllrl}
+\toprule
+Representation & Expected shape & Actual shape & Finite values & Status \\
+\midrule
+rf\_embedding & (8, 128) & (8, 128) & True & PASS \\
+kpi\_embedding & (8, 128) & (8, 128) & True & PASS \\
+shared\_rf & (8, 64) & (8, 64) & True & PASS \\
+private\_rf & (8, 64) & (8, 64) & True & PASS \\
+shared\_kpi & (8, 64) & (8, 64) & True & PASS \\
+private\_kpi & (8, 64) & (8, 64) & True & PASS \\
+predicted\_rf & (8, 64) & (8, 64) & True & PASS \\
+predicted\_kpi & (8, 64) & (8, 64) & True & PASS \\
+reconstructed\_rf & (8, 128) & (8, 128) & True & PASS \\
+reconstructed\_kpi & (8, 128) & (8, 128) & True & PASS \\
+residual\_rf & (8, 64) & (8, 64) & True & PASS \\
+residual\_kpi & (8, 64) & (8, 64) & True & PASS \\
+fusion\_input & (8, 518) & (8, 518) & True & PASS \\
+fused & (8, 128) & (8, 128) & True & PASS \\
+modality\_weights & (8, 2) & (8, 2) & True & PASS \\
+logits & (8, 4) & (8, 4) & True & PASS \\
+\bottomrule
+\end{tabular}

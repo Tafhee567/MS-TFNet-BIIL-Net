@@ -1,0 +1,5 @@
+Raw label,Class ID,Class name,Training,Testing,Total
+0,0,benign,7200,1800,9000
+1,1,pulse,7200,1800,9000
+2,2,single_tone,7200,1800,9000
+3,3,wideband,7200,1800,9000

@@ -1,0 +1,5 @@
+Scenario,Observed RF,Observed KPI,Paired observations,Imputed RF representations,Imputed KPI representations,Mean RF weight,Mean KPI weight,Prediction loss,Finite output
+Both modalities observed,8,8,8,0,0,0.5427759885787964,0.4572240710258484,0.2499473690986633,True
+RF only,8,0,0,0,8,1.0,0.0,0.0,True
+KPI only,0,8,0,8,0,0.0,1.0,-0.0,True
+Mixed availability,7,7,6,1,1,0.5303839445114136,0.4696160554885864,0.2475521266460418,True

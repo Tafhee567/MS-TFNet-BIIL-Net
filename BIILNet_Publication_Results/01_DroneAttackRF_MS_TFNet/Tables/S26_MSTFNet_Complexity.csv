@@ -1,0 +1,17 @@
+Metric,Value
+Total Parameters,210670
+Trainable Parameters,210670
+Encoder Parameters,209896
+Classifier Parameters,774
+MACs,109785920
+MMACs,109.78592
+Conv/Linear MFLOPs,219.57184
+Parameter Size (MiB),0.8036422729492188
+Parameter and Buffer Size (MiB),0.8127593994140625
+Weights File Size (MiB),0.86676025390625
+Training Checkpoint Size (MiB),2.5390825271606445
+Embedding Dimension,128
+CPU Logical Cores,4
+CPU Threads,2
+CPU,x86_64
+GPU,Tesla T4

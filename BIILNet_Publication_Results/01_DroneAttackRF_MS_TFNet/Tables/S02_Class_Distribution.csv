@@ -1,0 +1,7 @@
+Unnamed: 0,DS64frame,DS125frame,DS500frame,Total
+Jamming Attack,1540,785,197,2522
+No Drone Signal,792,404,95,1291
+Malicious Drone Only,709,359,87,1155
+Normal Communication,715,365,87,1167
+Deauthentication Attack,1737,831,216,2784
+Physical Attack,969,495,120,1584

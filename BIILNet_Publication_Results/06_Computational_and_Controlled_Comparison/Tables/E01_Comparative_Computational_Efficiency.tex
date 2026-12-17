@@ -1,0 +1,13 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Model & Total Parameters & Forward Active Parameters & MACs (M) & FLOPs (M) & Model Tensor Storage (MiB) & B1 Latency (ms) & B1 P95 Latency (ms) & B1 Peak Memory (MiB) & B64 Throughput (samples/s) \\
+\midrule
+KPI\_Only & 104581 & 104581 & 6.3872 & 12.7744 & 0.4024 & 4.1438 & 4.6944 & 30.0303 & 16218.3825 \\
+RF\_Only\_Scratch & 268844 & 268844 & 109.8428 & 219.6855 & 1.0347 & 4.4685 & 4.9497 & 38.2153 & 2465.2096 \\
+RF\_Only\_Pretrained & 268844 & 268844 & 109.8428 & 219.6855 & 1.0347 & 4.7504 & 6.7300 & 38.2153 & 2453.4456 \\
+Conventional\_Concat & 347885 & 347885 & 116.2054 & 232.4108 & 1.3396 & 8.0282 & 8.6938 & 38.5645 & 2171.6669 \\
+Capacity\_Matched\_Concat & 573116 & 573116 & 116.4289 & 232.8577 & 2.1988 & 7.8042 & 8.5450 & 39.4248 & 2181.3716 \\
+BIIL\_Scratch & 572975 & 572975 & 116.4273 & 232.8547 & 2.1983 & 9.4783 & 10.1239 & 39.4258 & 2069.2364 \\
+BIIL\_Full & 572975 & 572975 & 116.4273 & 232.8547 & 2.1983 & 9.6819 & 11.0126 & 39.4258 & 2064.9429 \\
+\bottomrule
+\end{tabular}

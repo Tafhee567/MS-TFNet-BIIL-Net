@@ -1,0 +1,8 @@
+Model,Parameters,Limited-data Accuracy (%),Limited-data Macro-F1 (%),Limited-label Accuracy (%),Limited-label Macro-F1 (%)
+KPI-Only,104581,92.6389,92.5969,97.7778,97.7805
+RF-Only (Scratch),268844,83.4028,83.3171,,
+RF-Only (Pretrained),268844,93.25,93.2467,99.75,99.7499
+Conventional Concat,347885,98.6389,98.6378,99.8889,99.8889
+Capacity-Matched Concat,573116,97.4444,97.4403,99.9167,99.9167
+BIIL-Scratch,572975,98.0139,98.0225,97.3889,97.3761
+BIIL-Net,572975,98.9028,98.9034,99.9861,99.9861

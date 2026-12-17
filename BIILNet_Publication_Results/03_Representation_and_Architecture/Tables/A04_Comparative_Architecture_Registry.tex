@@ -1,0 +1,29 @@
+\begin{tabular}{llrrlrrll}
+\toprule
+Variant & Family & Parameters & Trainable parameters & RF initialization & RF-to-KPI predictor & KPI-to-RF predictor & Output shape & Status \\
+\midrule
+BIIL\_Full & biil & 572975 & 572975 & pretrained & True & True & (2, 4) & PASS \\
+RF\_Only\_Pretrained & rf\_only & 268844 & 268844 & pretrained & False & False & (2, 4) & PASS \\
+RF\_Only\_Scratch & rf\_only & 268844 & 268844 & random & False & False & (2, 4) & PASS \\
+KPI\_Only & kpi\_only & 104581 & 104581 & Not applicable & False & False & (2, 4) & PASS \\
+Conventional\_Concat & concat & 347885 & 347885 & pretrained & False & False & (2, 4) & PASS \\
+BIIL\_Scratch & biil & 572975 & 572975 & random & True & True & (2, 4) & PASS \\
+BIIL\_Supervised\_Only & biil & 572975 & 572975 & pretrained & True & True & (2, 4) & PASS \\
+BIIL\_No\_Prediction\_Loss & biil & 572975 & 572975 & pretrained & True & True & (2, 4) & PASS \\
+BIIL\_No\_Cross\_Prediction & biil & 539311 & 539311 & pretrained & False & False & (2, 4) & PASS \\
+BIIL\_RF\_to\_KPI\_Only & biil & 556143 & 556143 & pretrained & True & False & (2, 4) & PASS \\
+BIIL\_KPI\_to\_RF\_Only & biil & 556143 & 556143 & pretrained & False & True & (2, 4) & PASS \\
+BIIL\_No\_Shared\_Private & biil & 613295 & 613295 & pretrained & True & True & (2, 4) & PASS \\
+BIIL\_Uniform\_Fusion & biil & 547949 & 547949 & pretrained & True & True & (2, 4) & PASS \\
+BIIL\_No\_Discrepancy & biil & 548399 & 548399 & pretrained & True & True & (2, 4) & PASS \\
+BIIL\_No\_Imputation & biil & 572975 & 572975 & pretrained & True & True & (2, 4) & PASS \\
+BIIL\_No\_Reconstruction & biil & 572975 & 572975 & pretrained & True & True & (2, 4) & PASS \\
+BIIL\_No\_Separation & biil & 572975 & 572975 & pretrained & True & True & (2, 4) & PASS \\
+BIIL\_No\_Anti\_Collapse & biil & 572975 & 572975 & pretrained & True & True & (2, 4) & PASS \\
+BIIL\_Random\_Pairing & biil & 572975 & 572975 & pretrained & True & True & (2, 4) & PASS \\
+BIIL\_Labelled\_Paired & biil & 572975 & 572975 & pretrained & True & True & (2, 4) & PASS \\
+BIIL\_Within\_Class\_Shuffled & biil & 572975 & 572975 & pretrained & True & True & (2, 4) & PASS \\
+BIIL\_KPI\_Clipped & biil & 572975 & 572975 & pretrained & True & True & (2, 4) & PASS \\
+BIIL\_KPI\_Prefix\_Resampled & biil & 572975 & 572975 & pretrained & True & True & (2, 4) & PASS \\
+\bottomrule
+\end{tabular}

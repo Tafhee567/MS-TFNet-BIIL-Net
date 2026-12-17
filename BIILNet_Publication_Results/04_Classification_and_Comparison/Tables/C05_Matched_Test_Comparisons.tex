@@ -1,0 +1,16 @@
+\begin{tabular}{llrrrrrrrrrrll}
+\toprule
+baseline & regime & baseline\_parameters & biil\_parameters & baseline\_accuracy & biil\_accuracy & accuracy\_gain\_pp & baseline\_macro\_f1 & biil\_macro\_f1 & macro\_f1\_gain\_pp & baseline\_errors & biil\_errors & baseline\_training\_status & biil\_training\_status \\
+\midrule
+KPI\_Only & data\_limited & 104581 & 572975 & 92.6389 & 98.9028 & 6.2639 & 92.5969 & 98.9034 & 6.3065 & 530 & 79 & completed & completed \\
+KPI\_Only & label\_limited & 104581 & 572975 & 97.7778 & 99.9861 & 2.2083 & 97.7805 & 99.9861 & 2.2056 & 160 & 1 & completed & incomplete\_checkpoint\_available \\
+RF\_Only\_Pretrained & data\_limited & 268844 & 572975 & 93.2500 & 98.9028 & 5.6528 & 93.2467 & 98.9034 & 5.6566 & 486 & 79 & completed & completed \\
+RF\_Only\_Pretrained & label\_limited & 268844 & 572975 & 99.7500 & 99.9861 & 0.2361 & 99.7499 & 99.9861 & 0.2362 & 18 & 1 & completed & incomplete\_checkpoint\_available \\
+RF\_Only\_Scratch & data\_limited & 268844 & 572975 & 83.4028 & 98.9028 & 15.5000 & 83.3171 & 98.9034 & 15.5862 & 1195 & 79 & completed & completed \\
+Conventional\_Concat & data\_limited & 347885 & 572975 & 98.6389 & 98.9028 & 0.2639 & 98.6378 & 98.9034 & 0.2656 & 98 & 79 & completed & completed \\
+Conventional\_Concat & label\_limited & 347885 & 572975 & 99.8889 & 99.9861 & 0.0972 & 99.8889 & 99.9861 & 0.0972 & 8 & 1 & completed & incomplete\_checkpoint\_available \\
+Capacity\_Matched\_Concat & data\_limited & 573116 & 572975 & 97.4444 & 98.9028 & 1.4583 & 97.4403 & 98.9034 & 1.4631 & 184 & 79 & completed & completed \\
+Capacity\_Matched\_Concat & label\_limited & 573116 & 572975 & 99.9167 & 99.9861 & 0.0694 & 99.9167 & 99.9861 & 0.0695 & 6 & 1 & incomplete\_checkpoint\_available & incomplete\_checkpoint\_available \\
+BIIL\_Scratch & data\_limited & 572975 & 572975 & 98.0139 & 98.9028 & 0.8889 & 98.0225 & 98.9034 & 0.8809 & 143 & 79 & completed & completed \\
+\bottomrule
+\end{tabular}

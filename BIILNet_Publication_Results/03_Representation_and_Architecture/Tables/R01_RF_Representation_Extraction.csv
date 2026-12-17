@@ -1,0 +1,3 @@
+Partition,Observations,Embedding dimension,Feature shape,Feature memory (MiB),Extraction seconds,Finite features
+Training,23754,128,"(23754, 128)",11.5986328125,44.25730648599984,True
+Validation,4188,128,"(4188, 128)",2.044921875,7.570731050000177,True

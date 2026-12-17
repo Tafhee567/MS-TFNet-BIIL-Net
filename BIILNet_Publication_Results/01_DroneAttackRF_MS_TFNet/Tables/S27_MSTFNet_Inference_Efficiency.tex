@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Device & Batch Size & Runs & Mean Batch Latency (ms) & Median Batch Latency (ms) & P95 Batch Latency (ms) & Latency SD (ms) & Mean Time per Image (ms) & Throughput (images/sec) & Peak CUDA Allocated (MiB) & Additional CUDA Memory (MiB) & CPU RSS Change (MiB) \\
+\midrule
+cuda & 1 & 100 & 3.5324 & 3.4738 & 3.7207 & 0.2009 & 3.5324 & 283.0920 & 85.9819 & 6.8560 & -- \\
+cuda & 16 & 100 & 7.2201 & 7.2099 & 7.3183 & 0.0373 & 0.4513 & 2216.0499 & 199.1650 & 109.7559 & -- \\
+cuda & 64 & 100 & 30.0545 & 30.0360 & 30.6957 & 0.4062 & 0.4696 & 2129.4621 & 566.2139 & 443.7734 & -- \\
+cpu & 1 & 30 & 12.3111 & 11.8197 & 15.0436 & 1.2387 & 12.3111 & 81.2276 & -- & -- & 0.0000 \\
+cpu & 16 & 30 & 102.4664 & 102.4040 & 105.4124 & 2.0529 & 6.4042 & 156.1487 & -- & -- & 8.6836 \\
+cpu & 64 & 30 & 607.1210 & 604.2892 & 638.9878 & 16.6573 & 9.4863 & 105.4156 & -- & -- & 0.0000 \\
+\bottomrule
+\end{tabular}

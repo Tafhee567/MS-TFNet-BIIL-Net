@@ -1,0 +1,21 @@
+\begin{tabular}{llll}
+\toprule
+Property & MS-TFNet & BIIL-Net & Controlled Comparison \\
+\midrule
+Learning Paradigm & Supervised source-domain learning & Centralized multimodal learning & Centralized matched optimization \\
+Dataset & DroneAttackRF & FedJam & FedJam \\
+Seed & 42 & 42 & 42 \\
+Optimizer & AdamW & AdamW & AdamW \\
+Maximum Epochs & 200 & 200 & Not applicable \\
+Successful Optimizer Updates & Epoch dependent & Run dependent & 3000 \\
+RF Encoder Learning Rate & 0.001 & 0.0001 & 0.0001 \\
+New Module Learning Rate & 0.001 & 0.001 & 0.001 \\
+Minimum Learning Rate & 0.000001 & 0.000001 & 0.000001 \\
+Weight Decay & 0.0001 & 0.0001 & 0.0001 \\
+Scheduler & Cosine annealing, epoch based & Cosine annealing, epoch based & Cosine annealing, update based \\
+Early Stopping & Patience 15 & Run dependent; new Cell 24 runs: 5 & Disabled \\
+Model Selection & Validation macro-F1 & Validation macro-F1 & Fixed endpoint and validation macro-F1 \\
+Primary Classification Loss & Cross-entropy & Cross-entropy plus auxiliary objectives & Original model-specific objectives \\
+Labelled Exposures & Run dependent & Run dependent & 96000 per model \\
+\bottomrule
+\end{tabular}

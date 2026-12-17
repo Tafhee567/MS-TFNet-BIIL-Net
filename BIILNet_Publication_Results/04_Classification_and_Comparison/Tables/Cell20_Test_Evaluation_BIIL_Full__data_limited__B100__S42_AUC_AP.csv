@@ -1,0 +1,5 @@
+Class,ROC-AUC,Average Precision
+Benign,1.0,1.0
+Pulse,1.0,1.0
+Single Tone,1.0,0.9999999999999999
+Wideband,1.0,1.0

@@ -1,0 +1,112 @@
+{
+    "framework": "BIIL-Net",
+    "source_dataset": "DroneAttackRF",
+    "target_dataset": "FedJam",
+    "training_mechanism": "centralized",
+    "federated_learning": false,
+    "original_fedjam_model": false,
+    "source_retraining": false,
+    "local_inventory_identifier": "local-inventory-sha256:8941fa645759b79076bc77e3b2a972d8f5b3658f846cdb48bc32d5c5cb631826",
+    "official_hf_revision": null,
+    "prepared_content_fingerprint": "421df749089a9231f313a6a3a4636b8ae9cf8060f3fbf763e0921edd608f30ee",
+    "partition_fingerprint": "0b2c2823374d0d6a73ba5cb925fa981adb78b90947fca5b14b073a67bd68d458",
+    "partition_method": "class_balance_optimized_group_shuffle_split",
+    "partition_seed": 42,
+    "validation_fraction_target": 0.15,
+    "validation_fraction_actual": 0.14988189821773673,
+    "original_observations": 36000,
+    "training_observations": 23754,
+    "validation_observations": 4188,
+    "testing_observations": 7200,
+    "invalid_training_observations": 0,
+    "training_test_overlap_exclusions": 853,
+    "conflicting_training_pairs_removed": 0,
+    "duplicate_training_pairs_removed": 5,
+    "test_duplicate_pairs_retained": 0,
+    "test_conflicting_pair_groups_retained": 0,
+    "official_test_preserved": true,
+    "exact_modality_overlap_controlled": true,
+    "recording_level_independence_verified": false,
+    "near_duplicate_independence_verified": false,
+    "rf_input_shape": [
+        3,
+        208,
+        288
+    ],
+    "rf_embedding_dimension": 128,
+    "rf_cache_enabled": true,
+    "kpi_input_shape": [
+        256,
+        5
+    ],
+    "number_of_classes": 4,
+    "class_names": [
+        "benign",
+        "pulse",
+        "single_tone",
+        "wideband"
+    ],
+    "label_mapping": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3
+    },
+    "data_budgets": [
+        1,
+        5,
+        10,
+        25,
+        50,
+        100
+    ],
+    "experimental_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "budget_rounding": "classwise_floor_minimum_one",
+    "validation_labels_in_budget": false,
+    "budget_selection": "simulated_class_stratified_label_selection",
+    "unlabelled_target_value": -100,
+    "test_loader_default": false,
+    "normalization_file": "normalization.json",
+    "partition_file": "partitions.npz",
+    "experimental_configuration": {
+        "seed": 42,
+        "batch_size": 64,
+        "epochs": 200,
+        "learning_rate": 0.001,
+        "minimum_learning_rate": 1e-06,
+        "weight_decay": 0.0001,
+        "early_stopping_patience": 15,
+        "optimizer": "AdamW",
+        "scheduler": "CosineAnnealingLR",
+        "criterion": "CrossEntropyLoss",
+        "selection_metric": "validation_macro_f1",
+        "selection_tiebreaker": "validation_loss",
+        "num_workers": 0,
+        "pin_memory": true,
+        "source_input_shape": [
+            3,
+            208,
+            288
+        ],
+        "data_budgets": [
+            1,
+            5,
+            10,
+            25,
+            50,
+            100
+        ],
+        "experimental_seeds": [
+            42,
+            123,
+            2026
+        ],
+        "training_mechanism": "centralized",
+        "federated_learning": false,
+        "original_fedjam_model": false
+    }
+}

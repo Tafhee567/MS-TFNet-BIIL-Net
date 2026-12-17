@@ -1,0 +1,124 @@
+{
+    "signature": "c37c91ff2c69d8e563e7163c86e02c9c819bfd6ffeb13947869a7bcc1a9f214d",
+    "models": [
+        "Capacity_Matched_Concat",
+        "BIIL_Full"
+    ],
+    "seed": 42,
+    "budget": 10,
+    "regime": "label_limited",
+    "successful_optimizer_updates": 3000,
+    "labelled_batch_size": 32,
+    "unlabelled_batch_size": 32,
+    "evaluation_batch_size": 64,
+    "validation_interval": 300,
+    "rf_learning_rate": 0.0001,
+    "new_learning_rate": 0.001,
+    "minimum_learning_rate": 1e-06,
+    "weight_decay": 0.0001,
+    "gradient_clip": 5.0,
+    "optimizer": "AdamW",
+    "scheduler": "CosineAnnealingLR_per_successful_update",
+    "precision": "AMP_FP16_with_FP32_retry",
+    "early_stopping": false,
+    "partition_fingerprint": "0b2c2823374d0d6a73ba5cb925fa981adb78b90947fca5b14b073a67bd68d458",
+    "prepared_content_fingerprint": "421df749089a9231f313a6a3a4636b8ae9cf8060f3fbf763e0921edd608f30ee",
+    "normalization_hash": "12513ad09842026513d9353bb79cf343c710d7474d3bacb8c109d288cdd18368",
+    "labelled_schedule_hash": "7774857e13ba394770b8020512718452106b281f47cb82276cff30e4114dabe1",
+    "unlabelled_schedule_hash": "8035878750acad5a08400f9a6004ee33a38d48ad17737bc6fadee3bc6a98cb5f",
+    "initialization": [
+        {
+            "Model": "Capacity_Matched_Concat",
+            "Parameters": 573116,
+            "RF Initialization Hash": "95f01187faae11960685b840da1f18cc1dddaa057af597672c26616d98fff2db",
+            "KPI Initialization Hash": "09f4d5cfa136f19eec78526d201715f25637028e0f6a9a47219633b99cccd202"
+        },
+        {
+            "Model": "BIIL_Full",
+            "Parameters": 572975,
+            "RF Initialization Hash": "95f01187faae11960685b840da1f18cc1dddaa057af597672c26616d98fff2db",
+            "KPI Initialization Hash": "09f4d5cfa136f19eec78526d201715f25637028e0f6a9a47219633b99cccd202"
+        }
+    ],
+    "reference_configurations": {
+        "Capacity_Matched_Concat": {
+            "model_config": {
+                "rf_embedding_dim": 128,
+                "kpi_embedding_dim": 128,
+                "shared_dim": 64,
+                "private_dim": 64,
+                "predictor_hidden_dim": 128,
+                "fusion_dim": 128,
+                "classifier_hidden_dim": 64,
+                "num_classes": 4,
+                "dropout": 0.1,
+                "rf_initialization": "pretrained",
+                "rf_trainable": true,
+                "kpi_trainable": true,
+                "shared_private": true,
+                "rf_to_kpi": true,
+                "kpi_to_rf": true,
+                "adaptive_fusion": true,
+                "use_discrepancy": true,
+                "use_imputation": true,
+                "kpi_clip": null,
+                "kpi_temporal_policy": "preserve",
+                "capacity_hidden_dim": 707
+            },
+            "loss_config": {
+                "classification_weight": 1.0,
+                "prediction_weight": 0.2,
+                "reconstruction_weight": 0.1,
+                "separation_weight": 0.05,
+                "variance_weight": 0.1,
+                "covariance_weight": 0.01,
+                "variance_target": 0.5,
+                "variance_eps": 0.0001,
+                "ignore_index": -100,
+                "prediction_pairing": "paired",
+                "prediction_labelled_only": false
+            },
+            "parameters": 573116,
+            "reference_checkpoint": "/kaggle/input/datasets/maikel440/until-ablation-biilnet/BIIL_Research/Experiments/Cell19_Training/Runs/Capacity_Matched_Concat__label_limited__B010__S42/best_model.pth"
+        },
+        "BIIL_Full": {
+            "model_config": {
+                "rf_embedding_dim": 128,
+                "kpi_embedding_dim": 128,
+                "shared_dim": 64,
+                "private_dim": 64,
+                "predictor_hidden_dim": 128,
+                "fusion_dim": 128,
+                "classifier_hidden_dim": 64,
+                "num_classes": 4,
+                "dropout": 0.1,
+                "rf_initialization": "pretrained",
+                "rf_trainable": true,
+                "kpi_trainable": true,
+                "shared_private": true,
+                "rf_to_kpi": true,
+                "kpi_to_rf": true,
+                "adaptive_fusion": true,
+                "use_discrepancy": true,
+                "use_imputation": true,
+                "kpi_clip": null,
+                "kpi_temporal_policy": "preserve"
+            },
+            "loss_config": {
+                "classification_weight": 1.0,
+                "prediction_weight": 0.2,
+                "reconstruction_weight": 0.1,
+                "separation_weight": 0.05,
+                "variance_weight": 0.1,
+                "covariance_weight": 0.01,
+                "variance_target": 0.5,
+                "variance_eps": 0.0001,
+                "ignore_index": -100,
+                "prediction_pairing": "paired",
+                "prediction_labelled_only": false
+            },
+            "parameters": 572975,
+            "reference_checkpoint": "/kaggle/input/datasets/maikel440/biil-first-output/BIIL_Research/Experiments/Cell19_Training/Runs/BIIL_Full__label_limited__B010__S42/best_model.pth"
+        }
+    }
+}

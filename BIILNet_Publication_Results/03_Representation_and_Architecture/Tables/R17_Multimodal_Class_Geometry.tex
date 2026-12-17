@@ -1,0 +1,30 @@
+\begin{tabular}{lllrrrrr}
+\toprule
+Partition & KPI family & Representation & Dimensions & fisher\_ratio & class\_explained\_variance & mean\_class\_separation & minimum\_class\_separation \\
+\midrule
+Training & statistical & RF only & 128 & 0.0132 & 0.0130 & 0.1738 & 0.0700 \\
+Training & statistical & KPI only & 80 & 0.0785 & 0.0728 & 0.4594 & 0.1628 \\
+Training & statistical & Balanced concatenation & 208 & 0.0448 & 0.0429 & 0.3267 & 0.1552 \\
+Validation & statistical & RF only & 128 & 0.0137 & 0.0135 & 0.1781 & 0.0788 \\
+Validation & statistical & KPI only & 80 & 0.0805 & 0.0745 & 0.4679 & 0.1818 \\
+Validation & statistical & Balanced concatenation & 208 & 0.0454 & 0.0435 & 0.3303 & 0.1644 \\
+Training & temporal & RF only & 128 & 0.0132 & 0.0130 & 0.1738 & 0.0700 \\
+Training & temporal & KPI only & 120 & 0.0579 & 0.0548 & 0.3947 & 0.1486 \\
+Training & temporal & Balanced concatenation & 248 & 0.0351 & 0.0339 & 0.2905 & 0.1479 \\
+Validation & temporal & RF only & 128 & 0.0137 & 0.0135 & 0.1781 & 0.0788 \\
+Validation & temporal & KPI only & 120 & 0.0576 & 0.0545 & 0.3966 & 0.1646 \\
+Validation & temporal & Balanced concatenation & 248 & 0.0351 & 0.0339 & 0.2923 & 0.1538 \\
+Training & spectral & RF only & 128 & 0.0132 & 0.0130 & 0.1738 & 0.0700 \\
+Training & spectral & KPI only & 60 & 0.0447 & 0.0428 & 0.3457 & 0.1478 \\
+Training & spectral & Balanced concatenation & 188 & 0.0287 & 0.0279 & 0.2652 & 0.1195 \\
+Validation & spectral & RF only & 128 & 0.0137 & 0.0135 & 0.1781 & 0.0788 \\
+Validation & spectral & KPI only & 60 & 0.0381 & 0.0367 & 0.3287 & 0.1468 \\
+Validation & spectral & Balanced concatenation & 188 & 0.0268 & 0.0261 & 0.2602 & 0.1249 \\
+Training & combined & RF only & 128 & 0.0132 & 0.0130 & 0.1738 & 0.0700 \\
+Training & combined & KPI only & 260 & 0.0607 & 0.0572 & 0.4037 & 0.1762 \\
+Training & combined & Balanced concatenation & 388 & 0.0364 & 0.0351 & 0.2964 & 0.1617 \\
+Validation & combined & RF only & 128 & 0.0137 & 0.0135 & 0.1781 & 0.0788 \\
+Validation & combined & KPI only & 260 & 0.0583 & 0.0551 & 0.3994 & 0.1657 \\
+Validation & combined & Balanced concatenation & 388 & 0.0358 & 0.0346 & 0.2961 & 0.1547 \\
+\bottomrule
+\end{tabular}

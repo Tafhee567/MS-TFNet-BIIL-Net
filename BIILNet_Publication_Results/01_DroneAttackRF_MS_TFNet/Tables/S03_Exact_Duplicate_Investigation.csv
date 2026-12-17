@@ -1,0 +1,4 @@
+duplicate_type,duplicate_groups,images_in_groups,redundant_images,conflicting_label_groups,cross_subset_groups
+Exact file duplicates,0,0,0,0,0
+Exact original pixel-array duplicates,0,0,0,0,0
+Exact RGB pixel duplicates,0,0,0,0,0

@@ -1,0 +1,33 @@
+\begin{tabular}{ll}
+\toprule
+Property & Value \\
+\midrule
+seed & 42 \\
+batch\_size & 64 \\
+epochs & 200 \\
+learning\_rate & 0.0010 \\
+minimum\_learning\_rate & 0.0000 \\
+weight\_decay & 0.0001 \\
+early\_stopping\_patience & 15 \\
+optimizer & AdamW \\
+scheduler & CosineAnnealingLR \\
+criterion & CrossEntropyLoss \\
+selection\_metric & validation\_macro\_f1 \\
+selection\_tiebreaker & validation\_loss \\
+num\_workers & 0 \\
+pin\_memory & True \\
+source\_input\_shape & [3, 208, 288] \\
+data\_budgets & [1, 5, 10, 25, 50, 100] \\
+experimental\_seeds & [42, 123, 2026] \\
+training\_mechanism & centralized \\
+federated\_learning & False \\
+original\_fedjam\_model & False \\
+rf\_learning\_rate & 0.0001 \\
+new\_modules\_learning\_rate & 0.0010 \\
+gradient\_clip\_norm & 5.0000 \\
+rf\_encoder\_frozen & False \\
+kpi\_encoder\_frozen & False \\
+training\_stage & 19 \\
+held\_out\_evaluation\_stage & 20 \\
+\bottomrule
+\end{tabular}

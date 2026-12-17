@@ -1,0 +1,8 @@
+metric,value
+Total parameters,210670.0
+Trainable parameters,210670.0
+Non-trainable parameters,0.0
+Encoder parameters,209896.0
+Classifier parameters,774.0
+FP32 parameter size (MiB),0.8036422729492188
+Parameters and buffers (MiB),0.8127593994140625
