@@ -5,8 +5,8 @@ Research implementation of a two-stage deep learning framework for wireless atta
 ## Code and access
 
 - [Repository](https://github.com/Tafhee567/MS-TFNet-BIIL-Net)
-- [Complete notebook with saved outputs](./MS_TFNet_BIIL_Net.ipynb)
-- [Open in Google Colab](https://colab.research.google.com/github/Tafhee567/MS-TFNet-BIIL-Net/blob/main/MS_TFNet_BIIL_Net.ipynb)
+- [Complete notebook with saved outputs](./fanet-image-with-jamming.ipynb)
+- [Open in Google Colab](https://colab.research.google.com/github/Tafhee567/MS-TFNet-BIIL-Net/blob/main/fanet-image-with-jamming.ipynb)
 - [Dependencies](./requirements.txt)
 - [MS-TFNet configuration](./configs/mstfnet.yaml)
 - [BIIL-Net configuration](./configs/biilnet.yaml)
@@ -35,7 +35,7 @@ This is an archival notebook with saved outputs, not a verified clean-run pipeli
 
 ## Notebook navigation and manuscript evidence
 
-All positions below are one-based notebook positions, including Markdown and empty cells, not execution counts or the internal CELL labels. Open the [notebook](./MS_TFNet_BIIL_Net.ipynb) and search the corresponding heading. Table/figure numbering refers to the supplied 24-page manuscript draft and must be updated for the final reformatted paper.
+All positions below are one-based notebook positions, including Markdown and empty cells, not execution counts or the internal CELL labels. Open the [notebook](./fanet-image-with-jamming.ipynb) and search the corresponding heading. Table/figure numbering refers to the supplied 24-page manuscript draft and must be updated for the final reformatted paper.
 
 | Manuscript item | Notebook positions | Source / heading |
 |---|---|---|
