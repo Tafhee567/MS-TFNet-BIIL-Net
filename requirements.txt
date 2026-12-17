@@ -1,0 +1,18 @@
+# Direct third-party imports found in the notebook.
+# Versions other than the recorded torch version are not verified.
+# Install a compatible CUDA build of torch and torchvision for your platform.
+torch==2.11.0
+torchvision
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+Pillow
+datasets
+psutil
+tqdm
+threadpoolctl
+umap-learn
+ipython
